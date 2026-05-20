@@ -1,0 +1,204 @@
+{
+  "servers": {
+    "project-billing-request": {
+      "mcp_server_name": "sap.mcp/project_billing_request",
+      "description": "MCP server for the project_billing_request service.",
+      "tools": {
+        "GET_ProjectBillingRequest": {
+          "description": "Get entities from ProjectBillingRequest",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$top": {
+                "type": "string",
+                "description": "Maximum number of entities to return"
+              },
+              "$filter": {
+                "type": "string",
+                "description": "OData filter expression, e.g. PlannedBillingDate le '2026-05-20'"
+              },
+              "$select": {
+                "type": "string",
+                "description": "Fields to select"
+              },
+              "$orderby": {
+                "type": "string",
+                "description": "Sort order"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "ProjectBillingRequestUUID": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+                "ProjectBillingRequestDescription": "Project Alpha - Milestone 1 Billing",
+                "PlannedBillingDate": "/Date(1747612800000)/",
+                "BillingRequestStatus": "Open",
+                "SoldToParty": "CUST-1001",
+                "NetAmount": "50000.00",
+                "TransactionCurrency": "EUR",
+                "Project": "P-2024-001",
+                "WBSElement": "P-2024-001.1"
+              },
+              {
+                "ProjectBillingRequestUUID": "c7b8e2a4-99d1-4f3e-b876-1f3c4d5e6f7a",
+                "ProjectBillingRequestDescription": "Project Beta - T&M Month 3",
+                "PlannedBillingDate": "/Date(1747526400000)/",
+                "BillingRequestStatus": "Open",
+                "SoldToParty": "CUST-1002",
+                "NetAmount": "25000.00",
+                "TransactionCurrency": "USD",
+                "Project": "P-2024-002",
+                "WBSElement": "P-2024-002.3"
+              }
+            ]
+          }
+        },
+        "POST_ProjectBillingRequest_SAPselfCreateProjectBillingRequest": {
+          "description": "Invoke action CreateProjectBillingRequest",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "body": {
+                "type": "string",
+                "description": "Action parameters as JSON string"
+              }
+            },
+            "required": ["body"]
+          },
+          "mock_response": {
+            "ProjectBillingRequestUUID": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+            "ProjectBillingRequestDescription": "Created Billing Request",
+            "BillingRequestStatus": "Open",
+            "SoldToParty": "CUST-1001",
+            "NetAmount": "50000.00",
+            "TransactionCurrency": "EUR"
+          }
+        },
+        "POST_ProjectBillingRequest_ProjectBillingRequestUUID_SAPselfCreateBillingDocumentRequest": {
+          "description": "Invoke action CreateBillingDocumentRequest",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "projectbillingrequestuuid": {
+                "type": "string",
+                "description": "Project Billing Request UUID"
+              },
+              "body": {
+                "type": "string",
+                "description": "Action parameters as JSON string"
+              }
+            },
+            "required": ["projectbillingrequestuuid"]
+          },
+          "mock_response": {
+            "BillingDocumentRequest": "0090000001",
+            "SalesDocument": "0090000001",
+            "SDDocumentCategory": "L",
+            "SalesDocumentType": "FV",
+            "SoldToParty": "CUST-1001",
+            "TransactionCurrency": "EUR"
+          }
+        }
+      }
+    },
+    "preliminary-billing-document": {
+      "mcp_server_name": "sap.mcp/preliminary_billing_document",
+      "description": "MCP server for the preliminary_billing_document service.",
+      "tools": {
+        "GET_PreliminaryBillingDocument": {
+          "description": "Get entities from PreliminaryBillingDocument",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$top": {
+                "type": "string",
+                "description": "Maximum number of entities to return"
+              },
+              "$filter": {
+                "type": "string",
+                "description": "OData filter expression"
+              },
+              "$select": {
+                "type": "string",
+                "description": "Fields to select"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "PrelimBillingDocument": "0080000001",
+                "PrelimBillingDocumentStatus": "InApproval",
+                "SoldToParty": "CUST-1001",
+                "NetAmount": "50000.00",
+                "TransactionCurrency": "EUR",
+                "CreationDate": "/Date(1747612800000)/"
+              }
+            ]
+          }
+        },
+        "POST_PreliminaryBillingDocument_SAPselfCreateFromSDDocument": {
+          "description": "Invoke action CreateFromSDDocument — creates a preliminary billing document from an SD document",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "body": {
+                "type": "string",
+                "description": "Action parameters including SDDocument reference as JSON string"
+              }
+            },
+            "required": ["body"]
+          },
+          "mock_response": {
+            "PrelimBillingDocument": "0080000001",
+            "PrelimBillingDocumentStatus": "Open",
+            "SoldToParty": "CUST-1001",
+            "NetAmount": "50000.00",
+            "TransactionCurrency": "EUR",
+            "CreationDate": "/Date(1747612800000)/"
+          }
+        },
+        "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfSetStatusToInProgress": {
+          "description": "Invoke action SetStatusToInProgress — submits the preliminary billing document for approval",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "PrelimBillingDocument": {
+                "type": "string",
+                "description": "Preliminary billing document ID"
+              },
+              "body": {
+                "type": "string",
+                "description": "Action parameters as JSON string"
+              }
+            },
+            "required": ["PrelimBillingDocument"]
+          },
+          "mock_response": {
+            "PrelimBillingDocument": "0080000001",
+            "PrelimBillingDocumentStatus": "InApproval",
+            "SoldToParty": "CUST-1001",
+            "NetAmount": "50000.00",
+            "TransactionCurrency": "EUR"
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "created_for_agent": "project-billing-agent",
+    "mock_mode": true,
+    "deterministic": true,
+    "total_servers": 2,
+    "total_tools": 6,
+    "generated_from": [
+      "specification/project-billing-agent/mcps/project-billing-request/translation.json",
+      "specification/project-billing-agent/mcps/preliminary-billing-document/translation.json"
+    ],
+    "generation_date": "2026-05-20"
+  }
+}

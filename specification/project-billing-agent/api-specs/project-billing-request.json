@@ -1,0 +1,4516 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Project Billing Request",
+    "version": "1.4.0",
+    "description": "This service enables you to create, read, update, and delete project billing requests for customer projects. A project billing request is a document generated when preparing billing for one or more billing elements. It is an intermediary document based on which billing document requests are generated. This service is based on the OData protocol and can be consumed by apps and other user interfaces."
+  },
+  "externalDocs": {
+    "description": "Business Documentation",
+    "url": "https://help.sap.com/http.svc/ahp2/SAP_S4HANA_CLOUD/2602.latest/EN/f4/2c7aa9b12a44aabf1a33ff4a7e743f/frameset.htm"
+  },
+  "x-sap-api-type": "ODATAV4",
+  "x-sap-shortText": "Create, read, update, and delete project billing requests using this synchronous inbound service",
+  "x-sap-software-min-version": "2602",
+  "x-sap-ext-overview": [
+    {
+      "name": "Communication Scenario",
+      "values": [
+        {
+          "text": "Project Billing Integration (SAP_COM_0909)",
+          "format": "plain"
+        }
+      ]
+    },
+    {
+      "name": "Scope Items",
+      "values": [
+        {
+          "text": "[Project Billing â Project-Based Services (4E9)](https://me.sap.com/processnavigator/SolP/4E9 \" Link To BP \")",
+          "format": "markdown"
+        }
+      ]
+    },
+    {
+      "name": "Authentication Methods",
+      "values": [
+        {
+          "text": "x509",
+          "format": "plain"
+        }
+      ]
+    },
+    {
+      "name": "Service Group Name",
+      "values": [
+        {
+          "text": "API_PROJECTBILLINGREQUEST",
+          "format": "plain"
+        }
+      ]
+    },
+    {
+      "name": "Business Object",
+      "values": [
+        {
+          "text": "Project Billing Request",
+          "format": "plain"
+        }
+      ]
+    }
+  ],
+  "servers": [
+    {
+      "url": "https://{host}:{port}/sap/opu/odata4/sap/api_projectbillingrequest/srvd_a2x/sap/projectbillingrequest/0001",
+      "variables": {
+        "host": {
+          "default": ""
+        },
+        "port": {
+          "default": ""
+        }
+      }
+    },
+    {
+      "url": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata4/sap/api_projectbillingrequest/srvd_a2x/sap/projectbillingrequest/0001"
+    }
+  ],
+  "x-sap-extensible": {
+    "supported": "manual",
+    "description": "If you are working with key user extensibility, the API can be extended by custom fields on the following business contexts (field usage for this API needs to be selected):\r\n* Accounting: Coding Block (FINS_CODING_BLOCK)\r\n* Items for Project Billing Request (PROJECT_BILLING_REQUEST_ITEM)\r\n\r\n[How to add an extension field to an API](https://help.sap.com/docs/SAP_S4HANA_CLOUD/0f69f8fb28ac4bf48d2b57b9637e81fa/ce819b8557194ae0aa180ba4ac6a04de.html)"
+  },
+  "tags": [
+    {
+      "name": "Project Billing Request"
+    },
+    {
+      "name": "Project Billing Request Item"
+    },
+    {
+      "name": "Proj Billg Req Item of Jrnl Entry Link"
+    },
+    {
+      "name": "Details for Written off items"
+    }
+  ],
+  "paths": {
+    "/ProjectBillingRequest": {
+      "get": {
+        "summary": "Get entities from ProjectBillingRequest",
+        "tags": [
+          "Project Billing Request"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/top"
+          },
+          {
+            "$ref": "#/components/parameters/skip"
+          },
+          {
+            "name": "$filter",
+            "in": "query",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/count"
+          },
+          {
+            "name": "$orderby",
+            "in": "query",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingRequestUUID desc",
+                  "ProjectBillingRequest",
+                  "ProjectBillingRequest desc",
+                  "ProjectBillingRequestStatus",
+                  "ProjectBillingRequestStatus desc",
+                  "ProjBillgReqApprovalStatus",
+                  "ProjBillgReqApprovalStatus desc",
+                  "SalesDocument",
+                  "SalesDocument desc",
+                  "ProjBillgReqLastChgdBy",
+                  "ProjBillgReqLastChgdBy desc",
+                  "ProjBillgReqLastChgdAtDteTme",
+                  "ProjBillgReqLastChgdAtDteTme desc",
+                  "ProjBillgReqCreatedBy",
+                  "ProjBillgReqCreatedBy desc",
+                  "ProjBillgReqCreatedAtDteTme",
+                  "ProjBillgReqCreatedAtDteTme desc",
+                  "ProjectUUID",
+                  "ProjectUUID desc",
+                  "ProjectInternalID",
+                  "ProjectInternalID desc",
+                  "SAP__Messages",
+                  "SAP__Messages desc"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingRequest",
+                  "ProjectBillingRequestStatus",
+                  "ProjBillgReqApprovalStatus",
+                  "SalesDocument",
+                  "ProjBillgReqLastChgdBy",
+                  "ProjBillgReqLastChgdAtDteTme",
+                  "ProjBillgReqCreatedBy",
+                  "ProjBillgReqCreatedAtDteTme",
+                  "ProjectUUID",
+                  "ProjectInternalID",
+                  "SAP__Messages"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_ProjectBillingReqItemTP",
+                  "_WrittenOffPrjBillgElmEntry"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entities",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "title": "Collection of ProjectBillingRequest_Type",
+                  "type": "object",
+                  "properties": {
+                    "@odata.count": {
+                      "$ref": "#/components/schemas/count"
+                    },
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequest/SAP__self.CreateBDRForPrepayment": {
+      "post": {
+        "summary": "Invoke action CreateBDRForPrepayment",
+        "tags": [
+          "Project Billing Request"
+        ],
+        "requestBody": {
+          "description": "Action parameters",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "BillingWBSElementInternalID": {
+                    "type": "string",
+                    "maxLength": 8
+                  },
+                  "PrjBlgElmPlndPpaytType": {
+                    "type": "string",
+                    "maxLength": 2
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "title": "Collection of D_PrjBlgElmCrteBillgDocReqR",
+                  "type": "object",
+                  "properties": {
+                    "@odata.count": {
+                      "$ref": "#/components/schemas/count"
+                    },
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_PrjBlgElmCrteBillgDocReqR"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequest/SAP__self.CreateProjectBillingRequest": {
+      "post": {
+        "summary": "Invoke action CreateProjectBillingRequest",
+        "tags": [
+          "Project Billing Request"
+        ],
+        "requestBody": {
+          "description": "Action parameters",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "BillingWBSElementInternalID": {
+                    "type": "string",
+                    "maxLength": 8
+                  },
+                  "OnAccountItemsAreIncluded": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_PrjBlgElmCrteProjBillgReqR"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequest/{ProjectBillingRequestUUID}": {
+      "parameters": [
+        {
+          "name": "ProjectBillingRequestUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Request UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get entity from ProjectBillingRequest by key",
+        "tags": [
+          "Project Billing Request"
+        ],
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingRequest",
+                  "ProjectBillingRequestStatus",
+                  "ProjBillgReqApprovalStatus",
+                  "SalesDocument",
+                  "ProjBillgReqLastChgdBy",
+                  "ProjBillgReqLastChgdAtDteTme",
+                  "ProjBillgReqCreatedBy",
+                  "ProjBillgReqCreatedAtDteTme",
+                  "ProjectUUID",
+                  "ProjectInternalID",
+                  "SAP__Messages"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_ProjectBillingReqItemTP",
+                  "_WrittenOffPrjBillgElmEntry"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequest/{ProjectBillingRequestUUID}/SAP__self.CreateBillingDocumentRequest": {
+      "post": {
+        "summary": "Invoke action CreateBillingDocumentRequest",
+        "tags": [
+          "Project Billing Request"
+        ],
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestUUID",
+            "in": "path",
+            "required": true,
+            "description": "Project Billing Request UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Action parameters",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Action": {
+                    "type": "string"
+                  },
+                  "OnAccountItemsAreIncluded": {
+                    "type": "boolean"
+                  },
+                  "ProjBillgAdhcBillgPlnItmIsCrtd": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "title": "Collection of D_PrjBlgElmCrteBillgDocReqR",
+                  "type": "object",
+                  "properties": {
+                    "@odata.count": {
+                      "$ref": "#/components/schemas/count"
+                    },
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_PrjBlgElmCrteBillgDocReqR"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequest/{ProjectBillingRequestUUID}/SAP__self.ReincludeWrittenOffRevenue": {
+      "post": {
+        "summary": "Invoke action ReincludeWrittenOffRevenue",
+        "tags": [
+          "Project Billing Request"
+        ],
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestUUID",
+            "in": "path",
+            "required": true,
+            "description": "Project Billing Request UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Action parameters",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "ProjBillgElmntEntrItmUUID": {
+                    "type": "string",
+                    "nullable": true,
+                    "format": "uuid",
+                    "example": "01234567-89ab-cdef-0123-456789abcdef"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Success"
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequest/{ProjectBillingRequestUUID}/SAP__self.DeleteProjectBillingRequest": {
+      "post": {
+        "summary": "Invoke action DeleteProjectBillingRequest",
+        "tags": [
+          "Project Billing Request"
+        ],
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestUUID",
+            "in": "path",
+            "required": true,
+            "description": "Project Billing Request UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_ProjBillgReqDeleteR"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequest/{ProjectBillingRequestUUID}/_ProjectBillingReqItemTP": {
+      "parameters": [
+        {
+          "name": "ProjectBillingRequestUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Request UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get entities from related _ProjectBillingReqItemTP",
+        "tags": [
+          "Project Billing Request",
+          "Project Billing Request Item"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/top"
+          },
+          {
+            "$ref": "#/components/parameters/skip"
+          },
+          {
+            "name": "$filter",
+            "in": "query",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/count"
+          },
+          {
+            "name": "$orderby",
+            "in": "query",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestItemUUID",
+                  "ProjectBillingRequestItemUUID desc",
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjBillgElmntEntrItmUUID desc",
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingRequestUUID desc",
+                  "ProjectBillingElementUUID",
+                  "ProjectBillingElementUUID desc",
+                  "SalesDocument",
+                  "SalesDocument desc",
+                  "SalesDocumentItem",
+                  "SalesDocumentItem desc",
+                  "ProjBillingRequestItemLongText",
+                  "ProjBillingRequestItemLongText desc",
+                  "ToBePostponedQuantity",
+                  "ToBePostponedQuantity desc",
+                  "ToBePostponedAmtInTransacCrcy",
+                  "ToBePostponedAmtInTransacCrcy desc",
+                  "ToBePostponedAmtInProjectCrcy",
+                  "ToBePostponedAmtInProjectCrcy desc",
+                  "ToBePostponedAmtInGlobalCrcy",
+                  "ToBePostponedAmtInGlobalCrcy desc",
+                  "ToBeWrittenOffQuantity",
+                  "ToBeWrittenOffQuantity desc",
+                  "ToBeWrittenOffAmtInTransCrcy",
+                  "ToBeWrittenOffAmtInTransCrcy desc",
+                  "ToBeWrittenOffAmtInProjectCrcy",
+                  "ToBeWrittenOffAmtInProjectCrcy desc",
+                  "ToBeWrittenOffAmtInGlobalCrcy",
+                  "ToBeWrittenOffAmtInGlobalCrcy desc",
+                  "BillableRevenueAmtInDocCrcy",
+                  "BillableRevenueAmtInDocCrcy desc",
+                  "ProjBillgReqItmCrtedByUser",
+                  "ProjBillgReqItmCrtedByUser desc",
+                  "ProjBillgReqItmCrtedAtDteTme",
+                  "ProjBillgReqItmCrtedAtDteTme desc",
+                  "ProjBillgReqItmLastChgdBy",
+                  "ProjBillgReqItmLastChgdBy desc",
+                  "ProjBillgReqItmLastChgdDteTme",
+                  "ProjBillgReqItmLastChgdDteTme desc",
+                  "ServicesRenderedDate",
+                  "ServicesRenderedDate desc",
+                  "ToBeBilledQuantity",
+                  "ToBeBilledQuantity desc",
+                  "ToBeBilledAmtInTransCrcy",
+                  "ToBeBilledAmtInTransCrcy desc",
+                  "ToBeBilledAmtInProjCurrency",
+                  "ToBeBilledAmtInProjCurrency desc",
+                  "ToBeBilledAmtInGlobCurrency",
+                  "ToBeBilledAmtInGlobCurrency desc",
+                  "OpenQuantity",
+                  "OpenQuantity desc",
+                  "OpenAmountInTransCrcy",
+                  "OpenAmountInTransCrcy desc",
+                  "OpenAmountInProjectCurrency",
+                  "OpenAmountInProjectCurrency desc",
+                  "OpenAmountInGlobalCurrency",
+                  "OpenAmountInGlobalCurrency desc",
+                  "OpenRevenueAmtInDocCrcy",
+                  "OpenRevenueAmtInDocCrcy desc",
+                  "NetPriceAmountInDocCrcy",
+                  "NetPriceAmountInDocCrcy desc",
+                  "NetPriceQuantity",
+                  "NetPriceQuantity desc",
+                  "NetPriceQuantityUnit",
+                  "NetPriceQuantityUnit desc",
+                  "Material",
+                  "Material desc",
+                  "TransactionCurrency",
+                  "TransactionCurrency desc",
+                  "GlobalCurrency",
+                  "GlobalCurrency desc",
+                  "ProjectCurrency",
+                  "ProjectCurrency desc",
+                  "DocumentCurrency",
+                  "DocumentCurrency desc",
+                  "QuantityUnit",
+                  "QuantityUnit desc",
+                  "ProjBillgReqItmSourceType",
+                  "ProjBillgReqItmSourceType desc",
+                  "ProjectBillingRequestItemDesc",
+                  "ProjectBillingRequestItemDesc desc",
+                  "BillingPlanUsageCategory",
+                  "BillingPlanUsageCategory desc",
+                  "BillingPlanItemUsage",
+                  "BillingPlanItemUsage desc",
+                  "ManualBillgSelForPrjBlgReqItem",
+                  "ManualBillgSelForPrjBlgReqItem desc",
+                  "SAP__Messages",
+                  "SAP__Messages desc"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestItemUUID",
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingElementUUID",
+                  "SalesDocument",
+                  "SalesDocumentItem",
+                  "ProjBillingRequestItemLongText",
+                  "ToBePostponedQuantity",
+                  "ToBePostponedAmtInTransacCrcy",
+                  "ToBePostponedAmtInProjectCrcy",
+                  "ToBePostponedAmtInGlobalCrcy",
+                  "ToBeWrittenOffQuantity",
+                  "ToBeWrittenOffAmtInTransCrcy",
+                  "ToBeWrittenOffAmtInProjectCrcy",
+                  "ToBeWrittenOffAmtInGlobalCrcy",
+                  "BillableRevenueAmtInDocCrcy",
+                  "ProjBillgReqItmCrtedByUser",
+                  "ProjBillgReqItmCrtedAtDteTme",
+                  "ProjBillgReqItmLastChgdBy",
+                  "ProjBillgReqItmLastChgdDteTme",
+                  "ServicesRenderedDate",
+                  "ToBeBilledQuantity",
+                  "ToBeBilledAmtInTransCrcy",
+                  "ToBeBilledAmtInProjCurrency",
+                  "ToBeBilledAmtInGlobCurrency",
+                  "OpenQuantity",
+                  "OpenAmountInTransCrcy",
+                  "OpenAmountInProjectCurrency",
+                  "OpenAmountInGlobalCurrency",
+                  "OpenRevenueAmtInDocCrcy",
+                  "NetPriceAmountInDocCrcy",
+                  "NetPriceQuantity",
+                  "NetPriceQuantityUnit",
+                  "Material",
+                  "TransactionCurrency",
+                  "GlobalCurrency",
+                  "ProjectCurrency",
+                  "DocumentCurrency",
+                  "QuantityUnit",
+                  "ProjBillgReqItmSourceType",
+                  "ProjectBillingRequestItemDesc",
+                  "BillingPlanUsageCategory",
+                  "BillingPlanItemUsage",
+                  "ManualBillgSelForPrjBlgReqItem",
+                  "SAP__Messages"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_PrjBlgReqItemJrnlEntrLink",
+                  "_ProjectBillingRequestTP"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entities",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "title": "Collection of ProjectBillingRequestItem_Type",
+                  "type": "object",
+                  "properties": {
+                    "@odata.count": {
+                      "$ref": "#/components/schemas/count"
+                    },
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      },
+      "post": {
+        "summary": "Add new entity to related _ProjectBillingReqItemTP",
+        "tags": [
+          "Project Billing Request",
+          "Project Billing Request Item"
+        ],
+        "requestBody": {
+          "required": true,
+          "description": "New entity",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type-create"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequest/{ProjectBillingRequestUUID}/_WrittenOffPrjBillgElmEntry": {
+      "parameters": [
+        {
+          "name": "ProjectBillingRequestUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Request UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get entities from related _WrittenOffPrjBillgElmEntry",
+        "tags": [
+          "Project Billing Request",
+          "Details for Written off items"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/top"
+          },
+          {
+            "$ref": "#/components/parameters/skip"
+          },
+          {
+            "name": "$filter",
+            "in": "query",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/count"
+          },
+          {
+            "name": "$orderby",
+            "in": "query",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjBillgElmntEntrItmUUID desc",
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingRequestUUID desc",
+                  "Material",
+                  "Material desc",
+                  "OpenAmountInTransCrcy",
+                  "OpenAmountInTransCrcy desc",
+                  "WBSElement",
+                  "WBSElement desc",
+                  "Ledger",
+                  "Ledger desc",
+                  "CompanyCode",
+                  "CompanyCode desc",
+                  "AccountingDocument",
+                  "AccountingDocument desc",
+                  "LedgerGLLineItem",
+                  "LedgerGLLineItem desc",
+                  "FiscalYear",
+                  "FiscalYear desc",
+                  "ServicesRenderedDate",
+                  "ServicesRenderedDate desc",
+                  "WrittenOffQuantity",
+                  "WrittenOffQuantity desc",
+                  "WrittenOffAmtInTransacCrcy",
+                  "WrittenOffAmtInTransacCrcy desc",
+                  "WrittenOffRevenueAmtInDocCrcy",
+                  "WrittenOffRevenueAmtInDocCrcy desc",
+                  "TransactionCurrency",
+                  "TransactionCurrency desc",
+                  "DocumentCurrency",
+                  "DocumentCurrency desc",
+                  "QuantityUnit",
+                  "QuantityUnit desc",
+                  "ProjectInternalID",
+                  "ProjectInternalID desc"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjectBillingRequestUUID",
+                  "Material",
+                  "OpenAmountInTransCrcy",
+                  "WBSElement",
+                  "Ledger",
+                  "CompanyCode",
+                  "AccountingDocument",
+                  "LedgerGLLineItem",
+                  "FiscalYear",
+                  "ServicesRenderedDate",
+                  "WrittenOffQuantity",
+                  "WrittenOffAmtInTransacCrcy",
+                  "WrittenOffRevenueAmtInDocCrcy",
+                  "TransactionCurrency",
+                  "DocumentCurrency",
+                  "QuantityUnit",
+                  "ProjectInternalID"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_ProjectBillingRequest"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entities",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "title": "Collection of WrittenOffPrjBlgElmEntrDets_Type",
+                  "type": "object",
+                  "properties": {
+                    "@odata.count": {
+                      "$ref": "#/components/schemas/count"
+                    },
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.WrittenOffPrjBlgElmEntrDets_Type"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItem": {
+      "get": {
+        "summary": "Get entities from ProjectBillingRequestItem",
+        "tags": [
+          "Project Billing Request Item"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/top"
+          },
+          {
+            "$ref": "#/components/parameters/skip"
+          },
+          {
+            "name": "$filter",
+            "in": "query",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/count"
+          },
+          {
+            "name": "$orderby",
+            "in": "query",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestItemUUID",
+                  "ProjectBillingRequestItemUUID desc",
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjBillgElmntEntrItmUUID desc",
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingRequestUUID desc",
+                  "ProjectBillingElementUUID",
+                  "ProjectBillingElementUUID desc",
+                  "SalesDocument",
+                  "SalesDocument desc",
+                  "SalesDocumentItem",
+                  "SalesDocumentItem desc",
+                  "ProjBillingRequestItemLongText",
+                  "ProjBillingRequestItemLongText desc",
+                  "ToBePostponedQuantity",
+                  "ToBePostponedQuantity desc",
+                  "ToBePostponedAmtInTransacCrcy",
+                  "ToBePostponedAmtInTransacCrcy desc",
+                  "ToBePostponedAmtInProjectCrcy",
+                  "ToBePostponedAmtInProjectCrcy desc",
+                  "ToBePostponedAmtInGlobalCrcy",
+                  "ToBePostponedAmtInGlobalCrcy desc",
+                  "ToBeWrittenOffQuantity",
+                  "ToBeWrittenOffQuantity desc",
+                  "ToBeWrittenOffAmtInTransCrcy",
+                  "ToBeWrittenOffAmtInTransCrcy desc",
+                  "ToBeWrittenOffAmtInProjectCrcy",
+                  "ToBeWrittenOffAmtInProjectCrcy desc",
+                  "ToBeWrittenOffAmtInGlobalCrcy",
+                  "ToBeWrittenOffAmtInGlobalCrcy desc",
+                  "BillableRevenueAmtInDocCrcy",
+                  "BillableRevenueAmtInDocCrcy desc",
+                  "ProjBillgReqItmCrtedByUser",
+                  "ProjBillgReqItmCrtedByUser desc",
+                  "ProjBillgReqItmCrtedAtDteTme",
+                  "ProjBillgReqItmCrtedAtDteTme desc",
+                  "ProjBillgReqItmLastChgdBy",
+                  "ProjBillgReqItmLastChgdBy desc",
+                  "ProjBillgReqItmLastChgdDteTme",
+                  "ProjBillgReqItmLastChgdDteTme desc",
+                  "ServicesRenderedDate",
+                  "ServicesRenderedDate desc",
+                  "ToBeBilledQuantity",
+                  "ToBeBilledQuantity desc",
+                  "ToBeBilledAmtInTransCrcy",
+                  "ToBeBilledAmtInTransCrcy desc",
+                  "ToBeBilledAmtInProjCurrency",
+                  "ToBeBilledAmtInProjCurrency desc",
+                  "ToBeBilledAmtInGlobCurrency",
+                  "ToBeBilledAmtInGlobCurrency desc",
+                  "OpenQuantity",
+                  "OpenQuantity desc",
+                  "OpenAmountInTransCrcy",
+                  "OpenAmountInTransCrcy desc",
+                  "OpenAmountInProjectCurrency",
+                  "OpenAmountInProjectCurrency desc",
+                  "OpenAmountInGlobalCurrency",
+                  "OpenAmountInGlobalCurrency desc",
+                  "OpenRevenueAmtInDocCrcy",
+                  "OpenRevenueAmtInDocCrcy desc",
+                  "NetPriceAmountInDocCrcy",
+                  "NetPriceAmountInDocCrcy desc",
+                  "NetPriceQuantity",
+                  "NetPriceQuantity desc",
+                  "NetPriceQuantityUnit",
+                  "NetPriceQuantityUnit desc",
+                  "Material",
+                  "Material desc",
+                  "TransactionCurrency",
+                  "TransactionCurrency desc",
+                  "GlobalCurrency",
+                  "GlobalCurrency desc",
+                  "ProjectCurrency",
+                  "ProjectCurrency desc",
+                  "DocumentCurrency",
+                  "DocumentCurrency desc",
+                  "QuantityUnit",
+                  "QuantityUnit desc",
+                  "ProjBillgReqItmSourceType",
+                  "ProjBillgReqItmSourceType desc",
+                  "ProjectBillingRequestItemDesc",
+                  "ProjectBillingRequestItemDesc desc",
+                  "BillingPlanUsageCategory",
+                  "BillingPlanUsageCategory desc",
+                  "BillingPlanItemUsage",
+                  "BillingPlanItemUsage desc",
+                  "ManualBillgSelForPrjBlgReqItem",
+                  "ManualBillgSelForPrjBlgReqItem desc",
+                  "SAP__Messages",
+                  "SAP__Messages desc"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestItemUUID",
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingElementUUID",
+                  "SalesDocument",
+                  "SalesDocumentItem",
+                  "ProjBillingRequestItemLongText",
+                  "ToBePostponedQuantity",
+                  "ToBePostponedAmtInTransacCrcy",
+                  "ToBePostponedAmtInProjectCrcy",
+                  "ToBePostponedAmtInGlobalCrcy",
+                  "ToBeWrittenOffQuantity",
+                  "ToBeWrittenOffAmtInTransCrcy",
+                  "ToBeWrittenOffAmtInProjectCrcy",
+                  "ToBeWrittenOffAmtInGlobalCrcy",
+                  "BillableRevenueAmtInDocCrcy",
+                  "ProjBillgReqItmCrtedByUser",
+                  "ProjBillgReqItmCrtedAtDteTme",
+                  "ProjBillgReqItmLastChgdBy",
+                  "ProjBillgReqItmLastChgdDteTme",
+                  "ServicesRenderedDate",
+                  "ToBeBilledQuantity",
+                  "ToBeBilledAmtInTransCrcy",
+                  "ToBeBilledAmtInProjCurrency",
+                  "ToBeBilledAmtInGlobCurrency",
+                  "OpenQuantity",
+                  "OpenAmountInTransCrcy",
+                  "OpenAmountInProjectCurrency",
+                  "OpenAmountInGlobalCurrency",
+                  "OpenRevenueAmtInDocCrcy",
+                  "NetPriceAmountInDocCrcy",
+                  "NetPriceQuantity",
+                  "NetPriceQuantityUnit",
+                  "Material",
+                  "TransactionCurrency",
+                  "GlobalCurrency",
+                  "ProjectCurrency",
+                  "DocumentCurrency",
+                  "QuantityUnit",
+                  "ProjBillgReqItmSourceType",
+                  "ProjectBillingRequestItemDesc",
+                  "BillingPlanUsageCategory",
+                  "BillingPlanItemUsage",
+                  "ManualBillgSelForPrjBlgReqItem",
+                  "SAP__Messages"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_PrjBlgReqItemJrnlEntrLink",
+                  "_ProjectBillingRequestTP"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entities",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "title": "Collection of ProjectBillingRequestItem_Type",
+                  "type": "object",
+                  "properties": {
+                    "@odata.count": {
+                      "$ref": "#/components/schemas/count"
+                    },
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItem/SAP__self.PostponeByDate": {
+      "post": {
+        "summary": "Invoke action PostponeByDate",
+        "tags": [
+          "Project Billing Request Item"
+        ],
+        "requestBody": {
+          "description": "Action parameters",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "ServicesRenderedDate": {
+                    "type": "string",
+                    "nullable": true,
+                    "format": "date",
+                    "example": "2017-04-13"
+                  },
+                  "ProjectBillingRequestUUID": {
+                    "type": "string",
+                    "nullable": true,
+                    "format": "uuid",
+                    "example": "01234567-89ab-cdef-0123-456789abcdef"
+                  },
+                  "BillingPlanUsageCategory": {
+                    "type": "string",
+                    "maxLength": 2
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Success"
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}": {
+      "parameters": [
+        {
+          "name": "ProjectBillingRequestItemUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Request Item UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get entity from ProjectBillingRequestItem by key",
+        "tags": [
+          "Project Billing Request Item"
+        ],
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestItemUUID",
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingElementUUID",
+                  "SalesDocument",
+                  "SalesDocumentItem",
+                  "ProjBillingRequestItemLongText",
+                  "ToBePostponedQuantity",
+                  "ToBePostponedAmtInTransacCrcy",
+                  "ToBePostponedAmtInProjectCrcy",
+                  "ToBePostponedAmtInGlobalCrcy",
+                  "ToBeWrittenOffQuantity",
+                  "ToBeWrittenOffAmtInTransCrcy",
+                  "ToBeWrittenOffAmtInProjectCrcy",
+                  "ToBeWrittenOffAmtInGlobalCrcy",
+                  "BillableRevenueAmtInDocCrcy",
+                  "ProjBillgReqItmCrtedByUser",
+                  "ProjBillgReqItmCrtedAtDteTme",
+                  "ProjBillgReqItmLastChgdBy",
+                  "ProjBillgReqItmLastChgdDteTme",
+                  "ServicesRenderedDate",
+                  "ToBeBilledQuantity",
+                  "ToBeBilledAmtInTransCrcy",
+                  "ToBeBilledAmtInProjCurrency",
+                  "ToBeBilledAmtInGlobCurrency",
+                  "OpenQuantity",
+                  "OpenAmountInTransCrcy",
+                  "OpenAmountInProjectCurrency",
+                  "OpenAmountInGlobalCurrency",
+                  "OpenRevenueAmtInDocCrcy",
+                  "NetPriceAmountInDocCrcy",
+                  "NetPriceQuantity",
+                  "NetPriceQuantityUnit",
+                  "Material",
+                  "TransactionCurrency",
+                  "GlobalCurrency",
+                  "ProjectCurrency",
+                  "DocumentCurrency",
+                  "QuantityUnit",
+                  "ProjBillgReqItmSourceType",
+                  "ProjectBillingRequestItemDesc",
+                  "BillingPlanUsageCategory",
+                  "BillingPlanItemUsage",
+                  "ManualBillgSelForPrjBlgReqItem",
+                  "SAP__Messages"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_PrjBlgReqItemJrnlEntrLink",
+                  "_ProjectBillingRequestTP"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      },
+      "patch": {
+        "summary": "Update entity in ProjectBillingRequestItem",
+        "tags": [
+          "Project Billing Request Item"
+        ],
+        "requestBody": {
+          "required": true,
+          "description": "New property values",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type-update"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Success"
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete entity from ProjectBillingRequestItem",
+        "tags": [
+          "Project Billing Request Item"
+        ],
+        "responses": {
+          "204": {
+            "description": "Success"
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}/SAP__self.ResetBillableValue": {
+      "post": {
+        "summary": "Invoke action ResetBillableValue",
+        "tags": [
+          "Project Billing Request Item"
+        ],
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "in": "path",
+            "required": true,
+            "description": "Project Billing Request Item UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Action parameters",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "PostponedValueIsReset": {
+                    "type": "boolean"
+                  },
+                  "WrittenOffValueIsReset": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Success"
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}/SAP__self.PostponeProjBillgReqItem": {
+      "post": {
+        "summary": "Invoke action PostponeProjBillgReqItem",
+        "tags": [
+          "Project Billing Request Item"
+        ],
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "in": "path",
+            "required": true,
+            "description": "Project Billing Request Item UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Success"
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}/SAP__self.WriteOffProjBillgReqItem": {
+      "post": {
+        "summary": "Invoke action WriteOffProjBillgReqItem",
+        "tags": [
+          "Project Billing Request Item"
+        ],
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "in": "path",
+            "required": true,
+            "description": "Project Billing Request Item UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Success"
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}/_PrjBlgReqItemJrnlEntrLink": {
+      "parameters": [
+        {
+          "name": "ProjectBillingRequestItemUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Request Item UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get related _PrjBlgReqItemJrnlEntrLink",
+        "tags": [
+          "Project Billing Request Item",
+          "Proj Billg Req Item of Jrnl Entry Link"
+        ],
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjectBillingElementUUID",
+                  "Ledger",
+                  "CompanyCode",
+                  "FiscalYear",
+                  "AccountingDocument",
+                  "LedgerGLLineItem"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_ProjectBillingRequestItem"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItemJELnk_Type"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}/_ProjectBillingRequestTP": {
+      "parameters": [
+        {
+          "name": "ProjectBillingRequestItemUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Request Item UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get related _ProjectBillingRequestTP",
+        "tags": [
+          "Project Billing Request Item",
+          "Project Billing Request"
+        ],
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingRequest",
+                  "ProjectBillingRequestStatus",
+                  "ProjBillgReqApprovalStatus",
+                  "SalesDocument",
+                  "ProjBillgReqLastChgdBy",
+                  "ProjBillgReqLastChgdAtDteTme",
+                  "ProjBillgReqCreatedBy",
+                  "ProjBillgReqCreatedAtDteTme",
+                  "ProjectUUID",
+                  "ProjectInternalID",
+                  "SAP__Messages"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_ProjectBillingReqItemTP",
+                  "_WrittenOffPrjBillgElmEntry"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItemJELnk": {
+      "get": {
+        "summary": "Get entities from ProjectBillingRequestItemJELnk",
+        "tags": [
+          "Proj Billg Req Item of Jrnl Entry Link"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/top"
+          },
+          {
+            "$ref": "#/components/parameters/skip"
+          },
+          {
+            "name": "$filter",
+            "in": "query",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/count"
+          },
+          {
+            "name": "$orderby",
+            "in": "query",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjBillgElmntEntrItmUUID desc",
+                  "ProjectBillingElementUUID",
+                  "ProjectBillingElementUUID desc",
+                  "Ledger",
+                  "Ledger desc",
+                  "CompanyCode",
+                  "CompanyCode desc",
+                  "FiscalYear",
+                  "FiscalYear desc",
+                  "AccountingDocument",
+                  "AccountingDocument desc",
+                  "LedgerGLLineItem",
+                  "LedgerGLLineItem desc"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjectBillingElementUUID",
+                  "Ledger",
+                  "CompanyCode",
+                  "FiscalYear",
+                  "AccountingDocument",
+                  "LedgerGLLineItem"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_ProjectBillingRequestItem"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entities",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "title": "Collection of ProjectBillingRequestItemJELnk_Type",
+                  "type": "object",
+                  "properties": {
+                    "@odata.count": {
+                      "$ref": "#/components/schemas/count"
+                    },
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItemJELnk_Type"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItemJELnk/{ProjBillgElmntEntrItmUUID}": {
+      "parameters": [
+        {
+          "name": "ProjBillgElmntEntrItmUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Element Entry UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get entity from ProjectBillingRequestItemJELnk by key",
+        "tags": [
+          "Proj Billg Req Item of Jrnl Entry Link"
+        ],
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjectBillingElementUUID",
+                  "Ledger",
+                  "CompanyCode",
+                  "FiscalYear",
+                  "AccountingDocument",
+                  "LedgerGLLineItem"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_ProjectBillingRequestItem"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItemJELnk_Type"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/ProjectBillingRequestItemJELnk/{ProjBillgElmntEntrItmUUID}/_ProjectBillingRequestItem": {
+      "parameters": [
+        {
+          "name": "ProjBillgElmntEntrItmUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Element Entry UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get entities from related _ProjectBillingRequestItem",
+        "tags": [
+          "Proj Billg Req Item of Jrnl Entry Link",
+          "Project Billing Request Item"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/top"
+          },
+          {
+            "$ref": "#/components/parameters/skip"
+          },
+          {
+            "name": "$filter",
+            "in": "query",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/count"
+          },
+          {
+            "name": "$orderby",
+            "in": "query",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestItemUUID",
+                  "ProjectBillingRequestItemUUID desc",
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjBillgElmntEntrItmUUID desc",
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingRequestUUID desc",
+                  "ProjectBillingElementUUID",
+                  "ProjectBillingElementUUID desc",
+                  "SalesDocument",
+                  "SalesDocument desc",
+                  "SalesDocumentItem",
+                  "SalesDocumentItem desc",
+                  "ProjBillingRequestItemLongText",
+                  "ProjBillingRequestItemLongText desc",
+                  "ToBePostponedQuantity",
+                  "ToBePostponedQuantity desc",
+                  "ToBePostponedAmtInTransacCrcy",
+                  "ToBePostponedAmtInTransacCrcy desc",
+                  "ToBePostponedAmtInProjectCrcy",
+                  "ToBePostponedAmtInProjectCrcy desc",
+                  "ToBePostponedAmtInGlobalCrcy",
+                  "ToBePostponedAmtInGlobalCrcy desc",
+                  "ToBeWrittenOffQuantity",
+                  "ToBeWrittenOffQuantity desc",
+                  "ToBeWrittenOffAmtInTransCrcy",
+                  "ToBeWrittenOffAmtInTransCrcy desc",
+                  "ToBeWrittenOffAmtInProjectCrcy",
+                  "ToBeWrittenOffAmtInProjectCrcy desc",
+                  "ToBeWrittenOffAmtInGlobalCrcy",
+                  "ToBeWrittenOffAmtInGlobalCrcy desc",
+                  "BillableRevenueAmtInDocCrcy",
+                  "BillableRevenueAmtInDocCrcy desc",
+                  "ProjBillgReqItmCrtedByUser",
+                  "ProjBillgReqItmCrtedByUser desc",
+                  "ProjBillgReqItmCrtedAtDteTme",
+                  "ProjBillgReqItmCrtedAtDteTme desc",
+                  "ProjBillgReqItmLastChgdBy",
+                  "ProjBillgReqItmLastChgdBy desc",
+                  "ProjBillgReqItmLastChgdDteTme",
+                  "ProjBillgReqItmLastChgdDteTme desc",
+                  "ServicesRenderedDate",
+                  "ServicesRenderedDate desc",
+                  "ToBeBilledQuantity",
+                  "ToBeBilledQuantity desc",
+                  "ToBeBilledAmtInTransCrcy",
+                  "ToBeBilledAmtInTransCrcy desc",
+                  "ToBeBilledAmtInProjCurrency",
+                  "ToBeBilledAmtInProjCurrency desc",
+                  "ToBeBilledAmtInGlobCurrency",
+                  "ToBeBilledAmtInGlobCurrency desc",
+                  "OpenQuantity",
+                  "OpenQuantity desc",
+                  "OpenAmountInTransCrcy",
+                  "OpenAmountInTransCrcy desc",
+                  "OpenAmountInProjectCurrency",
+                  "OpenAmountInProjectCurrency desc",
+                  "OpenAmountInGlobalCurrency",
+                  "OpenAmountInGlobalCurrency desc",
+                  "OpenRevenueAmtInDocCrcy",
+                  "OpenRevenueAmtInDocCrcy desc",
+                  "NetPriceAmountInDocCrcy",
+                  "NetPriceAmountInDocCrcy desc",
+                  "NetPriceQuantity",
+                  "NetPriceQuantity desc",
+                  "NetPriceQuantityUnit",
+                  "NetPriceQuantityUnit desc",
+                  "Material",
+                  "Material desc",
+                  "TransactionCurrency",
+                  "TransactionCurrency desc",
+                  "GlobalCurrency",
+                  "GlobalCurrency desc",
+                  "ProjectCurrency",
+                  "ProjectCurrency desc",
+                  "DocumentCurrency",
+                  "DocumentCurrency desc",
+                  "QuantityUnit",
+                  "QuantityUnit desc",
+                  "ProjBillgReqItmSourceType",
+                  "ProjBillgReqItmSourceType desc",
+                  "ProjectBillingRequestItemDesc",
+                  "ProjectBillingRequestItemDesc desc",
+                  "BillingPlanUsageCategory",
+                  "BillingPlanUsageCategory desc",
+                  "BillingPlanItemUsage",
+                  "BillingPlanItemUsage desc",
+                  "ManualBillgSelForPrjBlgReqItem",
+                  "ManualBillgSelForPrjBlgReqItem desc",
+                  "SAP__Messages",
+                  "SAP__Messages desc"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestItemUUID",
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingElementUUID",
+                  "SalesDocument",
+                  "SalesDocumentItem",
+                  "ProjBillingRequestItemLongText",
+                  "ToBePostponedQuantity",
+                  "ToBePostponedAmtInTransacCrcy",
+                  "ToBePostponedAmtInProjectCrcy",
+                  "ToBePostponedAmtInGlobalCrcy",
+                  "ToBeWrittenOffQuantity",
+                  "ToBeWrittenOffAmtInTransCrcy",
+                  "ToBeWrittenOffAmtInProjectCrcy",
+                  "ToBeWrittenOffAmtInGlobalCrcy",
+                  "BillableRevenueAmtInDocCrcy",
+                  "ProjBillgReqItmCrtedByUser",
+                  "ProjBillgReqItmCrtedAtDteTme",
+                  "ProjBillgReqItmLastChgdBy",
+                  "ProjBillgReqItmLastChgdDteTme",
+                  "ServicesRenderedDate",
+                  "ToBeBilledQuantity",
+                  "ToBeBilledAmtInTransCrcy",
+                  "ToBeBilledAmtInProjCurrency",
+                  "ToBeBilledAmtInGlobCurrency",
+                  "OpenQuantity",
+                  "OpenAmountInTransCrcy",
+                  "OpenAmountInProjectCurrency",
+                  "OpenAmountInGlobalCurrency",
+                  "OpenRevenueAmtInDocCrcy",
+                  "NetPriceAmountInDocCrcy",
+                  "NetPriceQuantity",
+                  "NetPriceQuantityUnit",
+                  "Material",
+                  "TransactionCurrency",
+                  "GlobalCurrency",
+                  "ProjectCurrency",
+                  "DocumentCurrency",
+                  "QuantityUnit",
+                  "ProjBillgReqItmSourceType",
+                  "ProjectBillingRequestItemDesc",
+                  "BillingPlanUsageCategory",
+                  "BillingPlanItemUsage",
+                  "ManualBillgSelForPrjBlgReqItem",
+                  "SAP__Messages"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_PrjBlgReqItemJrnlEntrLink",
+                  "_ProjectBillingRequestTP"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entities",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "title": "Collection of ProjectBillingRequestItem_Type",
+                  "type": "object",
+                  "properties": {
+                    "@odata.count": {
+                      "$ref": "#/components/schemas/count"
+                    },
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/WrittenOffProjectBillgElmEntry": {
+      "get": {
+        "summary": "Get entities from WrittenOffProjectBillgElmEntry",
+        "tags": [
+          "Details for Written off items"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/top"
+          },
+          {
+            "$ref": "#/components/parameters/skip"
+          },
+          {
+            "name": "$filter",
+            "in": "query",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/count"
+          },
+          {
+            "name": "$orderby",
+            "in": "query",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjBillgElmntEntrItmUUID desc",
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingRequestUUID desc",
+                  "Material",
+                  "Material desc",
+                  "OpenAmountInTransCrcy",
+                  "OpenAmountInTransCrcy desc",
+                  "WBSElement",
+                  "WBSElement desc",
+                  "Ledger",
+                  "Ledger desc",
+                  "CompanyCode",
+                  "CompanyCode desc",
+                  "AccountingDocument",
+                  "AccountingDocument desc",
+                  "LedgerGLLineItem",
+                  "LedgerGLLineItem desc",
+                  "FiscalYear",
+                  "FiscalYear desc",
+                  "ServicesRenderedDate",
+                  "ServicesRenderedDate desc",
+                  "WrittenOffQuantity",
+                  "WrittenOffQuantity desc",
+                  "WrittenOffAmtInTransacCrcy",
+                  "WrittenOffAmtInTransacCrcy desc",
+                  "WrittenOffRevenueAmtInDocCrcy",
+                  "WrittenOffRevenueAmtInDocCrcy desc",
+                  "TransactionCurrency",
+                  "TransactionCurrency desc",
+                  "DocumentCurrency",
+                  "DocumentCurrency desc",
+                  "QuantityUnit",
+                  "QuantityUnit desc",
+                  "ProjectInternalID",
+                  "ProjectInternalID desc"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjectBillingRequestUUID",
+                  "Material",
+                  "OpenAmountInTransCrcy",
+                  "WBSElement",
+                  "Ledger",
+                  "CompanyCode",
+                  "AccountingDocument",
+                  "LedgerGLLineItem",
+                  "FiscalYear",
+                  "ServicesRenderedDate",
+                  "WrittenOffQuantity",
+                  "WrittenOffAmtInTransacCrcy",
+                  "WrittenOffRevenueAmtInDocCrcy",
+                  "TransactionCurrency",
+                  "DocumentCurrency",
+                  "QuantityUnit",
+                  "ProjectInternalID"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_ProjectBillingRequest"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entities",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "title": "Collection of WrittenOffPrjBlgElmEntrDets_Type",
+                  "type": "object",
+                  "properties": {
+                    "@odata.count": {
+                      "$ref": "#/components/schemas/count"
+                    },
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.WrittenOffPrjBlgElmEntrDets_Type"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/WrittenOffProjectBillgElmEntry/{ProjBillgElmntEntrItmUUID}/{ProjectBillingRequestUUID}": {
+      "parameters": [
+        {
+          "name": "ProjBillgElmntEntrItmUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Element Entry UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        },
+        {
+          "name": "ProjectBillingRequestUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Request UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get entity from WrittenOffProjectBillgElmEntry by key",
+        "tags": [
+          "Details for Written off items"
+        ],
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjBillgElmntEntrItmUUID",
+                  "ProjectBillingRequestUUID",
+                  "Material",
+                  "OpenAmountInTransCrcy",
+                  "WBSElement",
+                  "Ledger",
+                  "CompanyCode",
+                  "AccountingDocument",
+                  "LedgerGLLineItem",
+                  "FiscalYear",
+                  "ServicesRenderedDate",
+                  "WrittenOffQuantity",
+                  "WrittenOffAmtInTransacCrcy",
+                  "WrittenOffRevenueAmtInDocCrcy",
+                  "TransactionCurrency",
+                  "DocumentCurrency",
+                  "QuantityUnit",
+                  "ProjectInternalID"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_ProjectBillingRequest"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.WrittenOffPrjBlgElmEntrDets_Type"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/WrittenOffProjectBillgElmEntry/{ProjBillgElmntEntrItmUUID}/{ProjectBillingRequestUUID}/_ProjectBillingRequest": {
+      "parameters": [
+        {
+          "name": "ProjBillgElmntEntrItmUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Element Entry UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        },
+        {
+          "name": "ProjectBillingRequestUUID",
+          "in": "path",
+          "required": true,
+          "description": "Project Billing Request UUID",
+          "schema": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get related _ProjectBillingRequest",
+        "tags": [
+          "Details for Written off items",
+          "Project Billing Request"
+        ],
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "ProjectBillingRequestUUID",
+                  "ProjectBillingRequest",
+                  "ProjectBillingRequestStatus",
+                  "ProjBillgReqApprovalStatus",
+                  "SalesDocument",
+                  "ProjBillgReqLastChgdBy",
+                  "ProjBillgReqLastChgdAtDteTme",
+                  "ProjBillgReqCreatedBy",
+                  "ProjBillgReqCreatedAtDteTme",
+                  "ProjectUUID",
+                  "ProjectInternalID",
+                  "SAP__Messages"
+                ]
+              }
+            }
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "explode": false,
+            "schema": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "*",
+                  "_ProjectBillingReqItemTP",
+                  "_WrittenOffPrjBillgElmEntry"
+                ]
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retrieved entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    },
+    "/$batch": {
+      "post": {
+        "summary": "Send a group of requests",
+        "description": "Group multiple requests into a single request payload, see [Batch Requests](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_BatchRequests).\n\n*Please note that \"Try it out\" is not supported for this request.*",
+        "tags": [
+          "Batch Requests"
+        ],
+        "requestBody": {
+          "required": true,
+          "description": "Batch request",
+          "content": {
+            "multipart/mixed;boundary=request-separator": {
+              "schema": {
+                "type": "string"
+              },
+              "example": "--request-separator\nContent-Type: application/http\nContent-Transfer-Encoding: binary\n\nGET ProjectBillingRequest HTTP/1.1\nAccept: application/json\n\n\n--request-separator--"
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Batch response",
+            "content": {
+              "multipart/mixed": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "--response-separator\nContent-Type: application/http\n\nHTTP/1.1 200 OK\nContent-Type: application/json\n\n{...}\n--response-separator--"
+              }
+            }
+          },
+          "4XX": {
+            "$ref": "#/components/responses/error"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.WrittenOffPrjBlgElmEntrDets_Type": {
+        "type": "object",
+        "properties": {
+          "ProjBillgElmntEntrItmUUID": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE Entry UUID",
+            "description": "Project Billing Element Entry UUID"
+          },
+          "ProjectBillingRequestUUID": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "Proj Billg Req UUID",
+            "description": "Project Billing Request UUID"
+          },
+          "Material": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Material",
+            "description": "Material Number"
+          },
+          "OpenAmountInTransCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Origl Amt Trans Crcy",
+            "description": "Original Amount in Transaction Currency"
+          },
+          "WBSElement": {
+            "type": "string",
+            "maxLength": 24,
+            "title": "WBS Element",
+            "description": "Work Breakdown Structure Element (WBS Element) Edited"
+          },
+          "Ledger": {
+            "type": "string",
+            "maxLength": 2,
+            "title": "Ledger",
+            "description": "Ledger in General Ledger Accounting"
+          },
+          "CompanyCode": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Company Code"
+          },
+          "AccountingDocument": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "Document Number",
+            "description": "Document Number of an Accounting Document"
+          },
+          "LedgerGLLineItem": {
+            "type": "string",
+            "maxLength": 6,
+            "title": "G/L Line Item",
+            "description": "Six-Character General Ledger Line Item"
+          },
+          "FiscalYear": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Fiscal Year"
+          },
+          "ServicesRenderedDate": {
+            "type": "string",
+            "nullable": true,
+            "format": "date",
+            "example": "2017-04-13",
+            "title": "Serv. Rendered Date",
+            "description": "Date on which services are rendered"
+          },
+          "WrittenOffQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0
+          },
+          "WrittenOffAmtInTransacCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0
+          },
+          "WrittenOffRevenueAmtInDocCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0
+          },
+          "TransactionCurrency": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Transaction Currency",
+            "description": "Project Billing Element Entry Transaction Currency"
+          },
+          "DocumentCurrency": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Document Currency"
+          },
+          "QuantityUnit": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Unit of measure"
+          },
+          "ProjectInternalID": {
+            "type": "string",
+            "maxLength": 8,
+            "title": "Project Def.",
+            "description": "Project (internal)"
+          },
+          "_ProjectBillingRequest": {
+            "nullable": true,
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type"
+              }
+            ]
+          }
+        },
+        "title": "Details for Written off items"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.WrittenOffPrjBlgElmEntrDets_Type-create": {
+        "type": "object",
+        "properties": {
+          "ProjBillgElmntEntrItmUUID": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE Entry UUID",
+            "description": "Project Billing Element Entry UUID"
+          },
+          "ProjectBillingRequestUUID": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "Proj Billg Req UUID",
+            "description": "Project Billing Request UUID"
+          },
+          "Material": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Material",
+            "description": "Material Number"
+          },
+          "OpenAmountInTransCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Origl Amt Trans Crcy",
+            "description": "Original Amount in Transaction Currency"
+          },
+          "WBSElement": {
+            "type": "string",
+            "maxLength": 24,
+            "title": "WBS Element",
+            "description": "Work Breakdown Structure Element (WBS Element) Edited"
+          },
+          "Ledger": {
+            "type": "string",
+            "maxLength": 2,
+            "title": "Ledger",
+            "description": "Ledger in General Ledger Accounting"
+          },
+          "CompanyCode": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Company Code"
+          },
+          "AccountingDocument": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "Document Number",
+            "description": "Document Number of an Accounting Document"
+          },
+          "LedgerGLLineItem": {
+            "type": "string",
+            "maxLength": 6,
+            "title": "G/L Line Item",
+            "description": "Six-Character General Ledger Line Item"
+          },
+          "FiscalYear": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Fiscal Year"
+          },
+          "ServicesRenderedDate": {
+            "type": "string",
+            "nullable": true,
+            "format": "date",
+            "example": "2017-04-13",
+            "title": "Serv. Rendered Date",
+            "description": "Date on which services are rendered"
+          },
+          "WrittenOffQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0
+          },
+          "WrittenOffAmtInTransacCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0
+          },
+          "WrittenOffRevenueAmtInDocCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0
+          },
+          "TransactionCurrency": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Transaction Currency",
+            "description": "Project Billing Element Entry Transaction Currency"
+          },
+          "DocumentCurrency": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Document Currency"
+          },
+          "QuantityUnit": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Unit of measure"
+          },
+          "ProjectInternalID": {
+            "type": "string",
+            "maxLength": 8,
+            "title": "Project Def.",
+            "description": "Project (internal)"
+          },
+          "_ProjectBillingRequest": {
+            "nullable": true,
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type-create"
+              }
+            ]
+          }
+        },
+        "required": [
+          "ProjBillgElmntEntrItmUUID",
+          "ProjectBillingRequestUUID"
+        ],
+        "title": "Details for Written off items (for create)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.WrittenOffPrjBlgElmEntrDets_Type-update": {
+        "type": "object",
+        "properties": {
+          "Material": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Material",
+            "description": "Material Number"
+          },
+          "OpenAmountInTransCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Origl Amt Trans Crcy",
+            "description": "Original Amount in Transaction Currency"
+          },
+          "WBSElement": {
+            "type": "string",
+            "maxLength": 24,
+            "title": "WBS Element",
+            "description": "Work Breakdown Structure Element (WBS Element) Edited"
+          },
+          "Ledger": {
+            "type": "string",
+            "maxLength": 2,
+            "title": "Ledger",
+            "description": "Ledger in General Ledger Accounting"
+          },
+          "CompanyCode": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Company Code"
+          },
+          "AccountingDocument": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "Document Number",
+            "description": "Document Number of an Accounting Document"
+          },
+          "LedgerGLLineItem": {
+            "type": "string",
+            "maxLength": 6,
+            "title": "G/L Line Item",
+            "description": "Six-Character General Ledger Line Item"
+          },
+          "FiscalYear": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Fiscal Year"
+          },
+          "ServicesRenderedDate": {
+            "type": "string",
+            "nullable": true,
+            "format": "date",
+            "example": "2017-04-13",
+            "title": "Serv. Rendered Date",
+            "description": "Date on which services are rendered"
+          },
+          "WrittenOffQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0
+          },
+          "WrittenOffAmtInTransacCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0
+          },
+          "WrittenOffRevenueAmtInDocCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0
+          },
+          "TransactionCurrency": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Transaction Currency",
+            "description": "Project Billing Element Entry Transaction Currency"
+          },
+          "DocumentCurrency": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Document Currency"
+          },
+          "QuantityUnit": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Unit of measure"
+          },
+          "ProjectInternalID": {
+            "type": "string",
+            "maxLength": 8,
+            "title": "Project Def.",
+            "description": "Project (internal)"
+          }
+        },
+        "title": "Details for Written off items (for update)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type": {
+        "type": "object",
+        "properties": {
+          "ProjectBillingRequestUUID": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "Proj Billg Req UUID",
+            "description": "Project Billing Request UUID"
+          },
+          "ProjectBillingRequest": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "PBR",
+            "description": "Project Billing Request"
+          },
+          "ProjectBillingRequestStatus": {
+            "type": "string",
+            "maxLength": 1,
+            "x-sap-object-node-type-reference": "ProjectBillingRequestStatus",
+            "title": "Billing Req Status",
+            "description": "Project Billing Request Status"
+          },
+          "ProjBillgReqApprovalStatus": {
+            "type": "string",
+            "maxLength": 1,
+            "x-sap-object-node-type-reference": "ProjBillgReqApprovalStatus",
+            "title": "PBR Apprvl Sts",
+            "description": "Project Billing Request Approval Status"
+          },
+          "SalesDocument": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "SD Document",
+            "description": "Sales and Distribution Document Number"
+          },
+          "ProjBillgReqLastChgdBy": {
+            "type": "string",
+            "maxLength": 12,
+            "title": "Changed By",
+            "description": "Project Billing Request Changed By"
+          },
+          "ProjBillgReqLastChgdAtDteTme": {
+            "type": "string",
+            "nullable": true,
+            "format": "date-time",
+            "example": "2017-04-13T15:51:04Z",
+            "title": "Changed On",
+            "description": "Project Billing Request Changed On"
+          },
+          "ProjBillgReqCreatedBy": {
+            "type": "string",
+            "maxLength": 12,
+            "title": "Created By",
+            "description": "Project Billing Request Created By"
+          },
+          "ProjBillgReqCreatedAtDteTme": {
+            "type": "string",
+            "nullable": true,
+            "format": "date-time",
+            "example": "2017-04-13T15:51:04Z",
+            "title": "Created On",
+            "description": "Project Billing Request Created On"
+          },
+          "ProjectUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "Entity GUID",
+            "description": "Entity Guid"
+          },
+          "ProjectInternalID": {
+            "type": "string",
+            "maxLength": 8,
+            "title": "Project Def.",
+            "description": "Project (internal)"
+          },
+          "SAP__Messages": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.SAP__Message"
+            }
+          },
+          "_ProjectBillingReqItemTP": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type"
+            }
+          },
+          "_WrittenOffPrjBillgElmEntry": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.WrittenOffPrjBlgElmEntrDets_Type"
+            }
+          }
+        },
+        "title": "Project Billing Request"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type-create": {
+        "type": "object",
+        "properties": {
+          "ProjectInternalID": {
+            "type": "string",
+            "maxLength": 8,
+            "title": "Project Def.",
+            "description": "Project (internal)"
+          },
+          "SAP__Messages": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.SAP__Message-create"
+            }
+          },
+          "_ProjectBillingReqItemTP": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type-create"
+            }
+          },
+          "_WrittenOffPrjBillgElmEntry": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.WrittenOffPrjBlgElmEntrDets_Type-create"
+            }
+          }
+        },
+        "title": "Project Billing Request (for create)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type-update": {
+        "type": "object",
+        "properties": {
+          "ProjectInternalID": {
+            "type": "string",
+            "maxLength": 8,
+            "title": "Project Def.",
+            "description": "Project (internal)"
+          },
+          "SAP__Messages": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.SAP__Message-update"
+            }
+          }
+        },
+        "title": "Project Billing Request (for update)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type": {
+        "type": "object",
+        "properties": {
+          "ProjectBillingRequestItemUUID": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "Item UUID",
+            "description": "Project Billing Request Item UUID"
+          },
+          "ProjBillgElmntEntrItmUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE Entry UUID",
+            "description": "Project Billing Element Entry UUID"
+          },
+          "ProjectBillingRequestUUID": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "Proj Billg Req UUID",
+            "description": "Project Billing Request UUID"
+          },
+          "ProjectBillingElementUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE UUID",
+            "description": "Project Billing Element UUID"
+          },
+          "SalesDocument": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "SD Document",
+            "description": "Sales and Distribution Document Number"
+          },
+          "SalesDocumentItem": {
+            "type": "string",
+            "maxLength": 6,
+            "title": "Item (SD)",
+            "description": "Item number of the SD document"
+          },
+          "ProjBillingRequestItemLongText": {
+            "type": "string",
+            "maxLength": 300,
+            "title": "Note",
+            "description": "Project Billing Request Item Long Text"
+          },
+          "ToBePostponedQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0,
+            "title": "To Be Postponed Qty",
+            "description": "To be Postponed Quantity"
+          },
+          "ToBePostponedAmtInTransacCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Amt ToPostpn TrCrcy",
+            "description": "To Be Postponed Amount in Transaction Currency"
+          },
+          "ToBePostponedAmtInProjectCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Amt ToPostpn PrCrcy",
+            "description": "To Be Postponed Amount in Project Currency"
+          },
+          "ToBePostponedAmtInGlobalCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Amt ToPostpn GlCrcy",
+            "description": "To Be Postponed Amount in Global Currency"
+          },
+          "ToBeWrittenOffQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0,
+            "title": "Qty to Write Off",
+            "description": "Project Billing Element Entry: To Be Written-Off Quantity"
+          },
+          "ToBeWrittenOffAmtInTransCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Amt ToWrtOff TrCrcy",
+            "description": "To Be Written-Off Amount in Transaction Currency"
+          },
+          "ToBeWrittenOffAmtInProjectCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Amt ToWrtOff PrCrcy",
+            "description": "To Be Written-Off Amount in Project Currency"
+          },
+          "ToBeWrittenOffAmtInGlobalCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Amt ToWrtOff GlCrcy",
+            "description": "To be Written-off Amount in Global Currency"
+          },
+          "BillableRevenueAmtInDocCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Billable Revenue"
+          },
+          "ProjBillgReqItmCrtedByUser": {
+            "type": "string",
+            "maxLength": 12,
+            "title": "Created By",
+            "description": "Project Billing Request Item Created By"
+          },
+          "ProjBillgReqItmCrtedAtDteTme": {
+            "type": "string",
+            "nullable": true,
+            "format": "date-time",
+            "example": "2017-04-13T15:51:04Z",
+            "title": "Created On",
+            "description": "Project Billing Request Item Created On"
+          },
+          "ProjBillgReqItmLastChgdBy": {
+            "type": "string",
+            "maxLength": 12,
+            "title": "Item Changed By",
+            "description": "Project Billing Request Item Changed By"
+          },
+          "ProjBillgReqItmLastChgdDteTme": {
+            "type": "string",
+            "nullable": true,
+            "format": "date-time",
+            "example": "2017-04-13T15:51:04Z",
+            "title": "Item Changed On",
+            "description": "Project Billing Request Item Changed On"
+          },
+          "ServicesRenderedDate": {
+            "type": "string",
+            "nullable": true,
+            "format": "date",
+            "example": "2017-04-13",
+            "title": "Serv. Rendered Date",
+            "description": "Date on which services are rendered"
+          },
+          "ToBeBilledQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0,
+            "title": "To Be Blld Qty",
+            "description": "Project Billing Element Entry: To Be Billed Quantity"
+          },
+          "ToBeBilledAmtInTransCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "To Be Blld Trans Cur",
+            "description": "To be Billed Amount in Transaction Currency"
+          },
+          "ToBeBilledAmtInProjCurrency": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "To Be Blld Proj Crcy",
+            "description": "To be Billed Amount in Project Currency"
+          },
+          "ToBeBilledAmtInGlobCurrency": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "To Be Blld GlobCrcy",
+            "description": "To be Billed Amount in Global Currecny"
+          },
+          "OpenQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0,
+            "title": "PBE Entry Open Qty",
+            "description": "Project Billing Element Entry Open Quantity"
+          },
+          "OpenAmountInTransCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Open Amt Trans Crcy",
+            "description": "Open Amount in Transaction Currency"
+          },
+          "OpenAmountInProjectCurrency": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Open Amt Proj Crcy",
+            "description": "Open Amount in Project Currency"
+          },
+          "OpenAmountInGlobalCurrency": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Open Amt Glob Crcy",
+            "description": "Open Amount in Global Currency"
+          },
+          "OpenRevenueAmtInDocCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Open Revenue",
+            "description": "Open Revenue in Document Currency"
+          },
+          "NetPriceAmountInDocCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Net Price"
+          },
+          "NetPriceQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 5,
+            "multipleOf": 1,
+            "minimum": -99999,
+            "maximum": 99999,
+            "example": 0,
+            "title": "Net Rate",
+            "description": "Pricing Unit for Sales Rate"
+          },
+          "NetPriceQuantityUnit": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Net Rate Unit",
+            "description": "Unit of Measure for Sales rate"
+          },
+          "Material": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Material",
+            "description": "Material Number"
+          },
+          "TransactionCurrency": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Transaction Currency",
+            "description": "Project Billing Request ItemTransaction Currency"
+          },
+          "GlobalCurrency": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Global Currency",
+            "description": "Project Billing Request Item Global Currency"
+          },
+          "ProjectCurrency": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Project Currency",
+            "description": "Project Billing Request Item Project Currency"
+          },
+          "DocumentCurrency": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Document Currency"
+          },
+          "QuantityUnit": {
+            "type": "string",
+            "maxLength": 3,
+            "title": "Unit of measure"
+          },
+          "ProjBillgReqItmSourceType": {
+            "type": "string",
+            "maxLength": 1,
+            "x-sap-object-node-type-reference": "ProjBillgReqItmSourceType",
+            "title": "PBR Item SourceType",
+            "description": "Project Billing Request Item Source Type"
+          },
+          "ProjectBillingRequestItemDesc": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Item Description"
+          },
+          "BillingPlanUsageCategory": {
+            "type": "string",
+            "maxLength": 2,
+            "title": "Billing Plan Us. Cat",
+            "description": "Billing Plan Usage Category"
+          },
+          "BillingPlanItemUsage": {
+            "type": "string",
+            "maxLength": 2,
+            "title": "Usage",
+            "description": "Billing Plan Item Usage"
+          },
+          "ManualBillgSelForPrjBlgReqItem": {
+            "type": "string",
+            "maxLength": 1,
+            "x-sap-object-node-type-reference": "ManualBillgSelForPrjBlgReqItem",
+            "title": "MnlBllySelection",
+            "description": "Project Billing Request Item Manual Billability Selection"
+          },
+          "SAP__Messages": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.SAP__Message"
+            }
+          },
+          "_PrjBlgReqItemJrnlEntrLink": {
+            "nullable": true,
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItemJELnk_Type"
+              }
+            ]
+          },
+          "_ProjectBillingRequestTP": {
+            "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type"
+          }
+        },
+        "title": "Project Billing Request Item"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type-create": {
+        "type": "object",
+        "properties": {
+          "ProjectBillingElementUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE UUID",
+            "description": "Project Billing Element UUID"
+          },
+          "ProjBillingRequestItemLongText": {
+            "type": "string",
+            "maxLength": 300,
+            "title": "Note",
+            "description": "Project Billing Request Item Long Text"
+          },
+          "ToBePostponedQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0,
+            "title": "To Be Postponed Qty",
+            "description": "To be Postponed Quantity"
+          },
+          "ToBePostponedAmtInTransacCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Amt ToPostpn TrCrcy",
+            "description": "To Be Postponed Amount in Transaction Currency"
+          },
+          "ToBeWrittenOffQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0,
+            "title": "Qty to Write Off",
+            "description": "Project Billing Element Entry: To Be Written-Off Quantity"
+          },
+          "ToBeWrittenOffAmtInTransCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Amt ToWrtOff TrCrcy",
+            "description": "To Be Written-Off Amount in Transaction Currency"
+          },
+          "BillableRevenueAmtInDocCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Billable Revenue"
+          },
+          "ServicesRenderedDate": {
+            "type": "string",
+            "nullable": true,
+            "format": "date",
+            "example": "2017-04-13",
+            "title": "Serv. Rendered Date",
+            "description": "Date on which services are rendered"
+          },
+          "ToBeBilledQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0,
+            "title": "To Be Blld Qty",
+            "description": "Project Billing Element Entry: To Be Billed Quantity"
+          },
+          "Material": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Material",
+            "description": "Material Number"
+          },
+          "ProjBillgReqItmSourceType": {
+            "type": "string",
+            "maxLength": 1,
+            "x-sap-object-node-type-reference": "ProjBillgReqItmSourceType",
+            "title": "PBR Item SourceType",
+            "description": "Project Billing Request Item Source Type"
+          },
+          "ProjectBillingRequestItemDesc": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Item Description"
+          },
+          "ManualBillgSelForPrjBlgReqItem": {
+            "type": "string",
+            "maxLength": 1,
+            "x-sap-object-node-type-reference": "ManualBillgSelForPrjBlgReqItem",
+            "title": "MnlBllySelection",
+            "description": "Project Billing Request Item Manual Billability Selection"
+          },
+          "SAP__Messages": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.SAP__Message-create"
+            }
+          },
+          "_PrjBlgReqItemJrnlEntrLink": {
+            "nullable": true,
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItemJELnk_Type-create"
+              }
+            ]
+          },
+          "_ProjectBillingRequestTP": {
+            "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequest_Type-create"
+          }
+        },
+        "title": "Project Billing Request Item (for create)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type-update": {
+        "type": "object",
+        "properties": {
+          "ProjectBillingElementUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE UUID",
+            "description": "Project Billing Element UUID"
+          },
+          "ProjBillingRequestItemLongText": {
+            "type": "string",
+            "maxLength": 300,
+            "title": "Note",
+            "description": "Project Billing Request Item Long Text"
+          },
+          "ToBePostponedQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0,
+            "title": "To Be Postponed Qty",
+            "description": "To be Postponed Quantity"
+          },
+          "ToBePostponedAmtInTransacCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Amt ToPostpn TrCrcy",
+            "description": "To Be Postponed Amount in Transaction Currency"
+          },
+          "ToBeWrittenOffQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0,
+            "title": "Qty to Write Off",
+            "description": "Project Billing Element Entry: To Be Written-Off Quantity"
+          },
+          "ToBeWrittenOffAmtInTransCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Amt ToWrtOff TrCrcy",
+            "description": "To Be Written-Off Amount in Transaction Currency"
+          },
+          "BillableRevenueAmtInDocCrcy": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "example": 0,
+            "title": "Billable Revenue"
+          },
+          "ServicesRenderedDate": {
+            "type": "string",
+            "nullable": true,
+            "format": "date",
+            "example": "2017-04-13",
+            "title": "Serv. Rendered Date",
+            "description": "Date on which services are rendered"
+          },
+          "ToBeBilledQuantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "format": "decimal",
+            "x-sap-precision": 23,
+            "x-sap-scale": 3,
+            "multipleOf": 0.001,
+            "example": 0,
+            "title": "To Be Blld Qty",
+            "description": "Project Billing Element Entry: To Be Billed Quantity"
+          },
+          "Material": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Material",
+            "description": "Material Number"
+          },
+          "ProjectBillingRequestItemDesc": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Item Description"
+          },
+          "ManualBillgSelForPrjBlgReqItem": {
+            "type": "string",
+            "maxLength": 1,
+            "x-sap-object-node-type-reference": "ManualBillgSelForPrjBlgReqItem",
+            "title": "MnlBllySelection",
+            "description": "Project Billing Request Item Manual Billability Selection"
+          },
+          "SAP__Messages": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.SAP__Message-update"
+            }
+          }
+        },
+        "title": "Project Billing Request Item (for update)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItemJELnk_Type": {
+        "type": "object",
+        "properties": {
+          "ProjBillgElmntEntrItmUUID": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE Entry UUID",
+            "description": "Project Billing Element Entry UUID"
+          },
+          "ProjectBillingElementUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE UUID",
+            "description": "Project Billing Element UUID"
+          },
+          "Ledger": {
+            "type": "string",
+            "maxLength": 2,
+            "title": "Ledger",
+            "description": "Ledger in General Ledger Accounting"
+          },
+          "CompanyCode": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Company Code"
+          },
+          "FiscalYear": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Fiscal Year"
+          },
+          "AccountingDocument": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "Document Number",
+            "description": "Document Number of an Accounting Document"
+          },
+          "LedgerGLLineItem": {
+            "type": "string",
+            "maxLength": 6,
+            "title": "G/L Line Item",
+            "description": "Six-Character General Ledger Line Item"
+          },
+          "_ProjectBillingRequestItem": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type"
+            }
+          }
+        },
+        "title": "Proj Billg Req Item of Jrnl Entry Link"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItemJELnk_Type-create": {
+        "type": "object",
+        "properties": {
+          "ProjBillgElmntEntrItmUUID": {
+            "type": "string",
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE Entry UUID",
+            "description": "Project Billing Element Entry UUID"
+          },
+          "ProjectBillingElementUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE UUID",
+            "description": "Project Billing Element UUID"
+          },
+          "Ledger": {
+            "type": "string",
+            "maxLength": 2,
+            "title": "Ledger",
+            "description": "Ledger in General Ledger Accounting"
+          },
+          "CompanyCode": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Company Code"
+          },
+          "FiscalYear": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Fiscal Year"
+          },
+          "AccountingDocument": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "Document Number",
+            "description": "Document Number of an Accounting Document"
+          },
+          "LedgerGLLineItem": {
+            "type": "string",
+            "maxLength": 6,
+            "title": "G/L Line Item",
+            "description": "Six-Character General Ledger Line Item"
+          },
+          "_ProjectBillingRequestItem": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItem_Type-create"
+            }
+          }
+        },
+        "required": [
+          "ProjBillgElmntEntrItmUUID"
+        ],
+        "title": "Proj Billg Req Item of Jrnl Entry Link (for create)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.ProjectBillingRequestItemJELnk_Type-update": {
+        "type": "object",
+        "properties": {
+          "ProjectBillingElementUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE UUID",
+            "description": "Project Billing Element UUID"
+          },
+          "Ledger": {
+            "type": "string",
+            "maxLength": 2,
+            "title": "Ledger",
+            "description": "Ledger in General Ledger Accounting"
+          },
+          "CompanyCode": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Company Code"
+          },
+          "FiscalYear": {
+            "type": "string",
+            "maxLength": 4,
+            "title": "Fiscal Year"
+          },
+          "AccountingDocument": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "Document Number",
+            "description": "Document Number of an Accounting Document"
+          },
+          "LedgerGLLineItem": {
+            "type": "string",
+            "maxLength": 6,
+            "title": "G/L Line Item",
+            "description": "Six-Character General Ledger Line Item"
+          }
+        },
+        "title": "Proj Billg Req Item of Jrnl Entry Link (for update)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_ProjBillgReqDeleteR": {
+        "type": "object",
+        "properties": {
+          "Status": {
+            "type": "boolean",
+            "title": "Boolean Variable (X = True, - = False, Space = Unknown)"
+          }
+        },
+        "title": "D_ProjBillgReqDeleteR"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_ProjBillgReqDeleteR-create": {
+        "type": "object",
+        "properties": {
+          "Status": {
+            "type": "boolean",
+            "title": "Boolean Variable (X = True, - = False, Space = Unknown)"
+          }
+        },
+        "title": "D_ProjBillgReqDeleteR (for create)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_ProjBillgReqDeleteR-update": {
+        "type": "object",
+        "properties": {
+          "Status": {
+            "type": "boolean",
+            "title": "Boolean Variable (X = True, - = False, Space = Unknown)"
+          }
+        },
+        "title": "D_ProjBillgReqDeleteR (for update)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_PrjBlgElmCrteBillgDocReqR": {
+        "type": "object",
+        "properties": {
+          "BillingDocumentRequest": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "SD Document",
+            "description": "Sales and Distribution Document Number"
+          },
+          "ProjBillgElmntEntrItmFlowUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE Entry UUID",
+            "description": "Project Billing Element Entry UUID"
+          },
+          "ProjectBillingRequest": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "BDR Source Document",
+            "description": "Source document on which a billing document request is based"
+          }
+        },
+        "title": "D_PrjBlgElmCrteBillgDocReqR"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_PrjBlgElmCrteBillgDocReqR-create": {
+        "type": "object",
+        "properties": {
+          "BillingDocumentRequest": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "SD Document",
+            "description": "Sales and Distribution Document Number"
+          },
+          "ProjBillgElmntEntrItmFlowUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE Entry UUID",
+            "description": "Project Billing Element Entry UUID"
+          },
+          "ProjectBillingRequest": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "BDR Source Document",
+            "description": "Source document on which a billing document request is based"
+          }
+        },
+        "title": "D_PrjBlgElmCrteBillgDocReqR (for create)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_PrjBlgElmCrteBillgDocReqR-update": {
+        "type": "object",
+        "properties": {
+          "BillingDocumentRequest": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "SD Document",
+            "description": "Sales and Distribution Document Number"
+          },
+          "ProjBillgElmntEntrItmFlowUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "PBE Entry UUID",
+            "description": "Project Billing Element Entry UUID"
+          },
+          "ProjectBillingRequest": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "BDR Source Document",
+            "description": "Source document on which a billing document request is based"
+          }
+        },
+        "title": "D_PrjBlgElmCrteBillgDocReqR (for update)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_PrjBlgElmCrteProjBillgReqR": {
+        "type": "object",
+        "properties": {
+          "ProjectBillingRequest": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "PBR",
+            "description": "Project Billing Request"
+          },
+          "ProjectBillingRequestUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "Proj Billg Req UUID",
+            "description": "Project Billing Request UUID"
+          }
+        },
+        "title": "D_PrjBlgElmCrteProjBillgReqR"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_PrjBlgElmCrteProjBillgReqR-create": {
+        "type": "object",
+        "properties": {
+          "ProjectBillingRequest": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "PBR",
+            "description": "Project Billing Request"
+          },
+          "ProjectBillingRequestUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "Proj Billg Req UUID",
+            "description": "Project Billing Request UUID"
+          }
+        },
+        "title": "D_PrjBlgElmCrteProjBillgReqR (for create)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.D_PrjBlgElmCrteProjBillgReqR-update": {
+        "type": "object",
+        "properties": {
+          "ProjectBillingRequest": {
+            "type": "string",
+            "maxLength": 10,
+            "title": "PBR",
+            "description": "Project Billing Request"
+          },
+          "ProjectBillingRequestUUID": {
+            "type": "string",
+            "nullable": true,
+            "format": "uuid",
+            "example": "01234567-89ab-cdef-0123-456789abcdef",
+            "title": "Proj Billg Req UUID",
+            "description": "Project Billing Request UUID"
+          }
+        },
+        "title": "D_PrjBlgElmCrteProjBillgReqR (for update)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.SAP__Message": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string",
+            "nullable": true
+          },
+          "additionalTargets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "transition": {
+            "type": "boolean"
+          },
+          "numericSeverity": {
+            "type": "integer",
+            "format": "uint8"
+          },
+          "longtextUrl": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "title": "SAP__Message"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.SAP__Message-create": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string",
+            "nullable": true
+          },
+          "additionalTargets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "transition": {
+            "type": "boolean"
+          },
+          "numericSeverity": {
+            "type": "integer",
+            "format": "uint8"
+          },
+          "longtextUrl": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "title": "SAP__Message (for create)"
+      },
+      "com.sap.gateway.srvd_a2x.api_projectbillingrequest.v0001.SAP__Message-update": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string",
+            "nullable": true
+          },
+          "additionalTargets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "transition": {
+            "type": "boolean"
+          },
+          "numericSeverity": {
+            "type": "integer",
+            "format": "uint8"
+          },
+          "longtextUrl": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "title": "SAP__Message (for update)"
+      },
+      "count": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "string"
+          }
+        ],
+        "description": "The number of entities in the collection. Available when using the [$count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount) query option."
+      },
+      "error": {
+        "type": "object",
+        "required": [
+          "error"
+        ],
+        "properties": {
+          "error": {
+            "type": "object",
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              },
+              "target": {
+                "type": "string"
+              },
+              "details": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "code",
+                    "message"
+                  ],
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "target": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "innererror": {
+                "type": "object",
+                "description": "The structure of this object is service-specific"
+              }
+            }
+          }
+        }
+      }
+    },
+    "parameters": {
+      "top": {
+        "name": "$top",
+        "in": "query",
+        "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+        "schema": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "example": 50
+      },
+      "skip": {
+        "name": "$skip",
+        "in": "query",
+        "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+        "schema": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "count": {
+        "name": "$count",
+        "in": "query",
+        "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+        "schema": {
+          "type": "boolean"
+        }
+      },
+      "search": {
+        "name": "$search",
+        "in": "query",
+        "description": "Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)",
+        "schema": {
+          "type": "string"
+        }
+      }
+    },
+    "responses": {
+      "error": {
+        "description": "Error",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/error"
+            }
+          }
+        }
+      }
+    },
+    "securitySchemes": {
+      "OAuth2Auth": {
+        "type": "oauth2",
+        "flows": {
+          "authorizationCode": {
+            "scopes": {
+              "OV4:API_PROJECTBILLINGREQUEST": ""
+            },
+            "refreshUrl": "https://{host}:{port}",
+            "authorizationUrl": "https://{host}:{port}",
+            "tokenUrl": "https://{host}:{port}"
+          }
+        }
+      },
+      "BasicAuth": {
+        "type": "http",
+        "scheme": "basic"
+      }
+    }
+  },
+  "security": [
+    {
+      "OAuth2Auth": [
+        "OV4:API_PROJECTBILLINGREQUEST"
+      ]
+    },
+    {
+      "BasicAuth": []
+    }
+  ]
+}

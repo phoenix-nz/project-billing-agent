@@ -1,0 +1,2835 @@
+{
+  "mcpTranslationVersion": "0.1",
+  "target": {
+    "ordId": "sap.s4:apiResource:CE_PRELIMINARYBILLINGDOCUMENT_0001:v1",
+    "type": "openapi-v3"
+  },
+  "serverInfo": {
+    "name": "sap.mcp/preliminary_billing_document",
+    "title": "preliminary_billing_document",
+    "version": "1.0.0",
+    "description": "MCP server for the preliminary_billing_document service."
+  },
+  "tools": [
+    {
+      "name": "GET_PrelimBillgDocItemPartner",
+      "title": "GET_PrelimBillgDocItemPartner",
+      "description": "Get entities from PrelimBillgDocItemPartner",
+      "openApiType": {
+        "path": "/PrelimBillgDocItemPartner",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillgDocItemPartner_PrelimBillingDocument_PrelimBillingDocumentItem_PartnerFunction",
+      "title": "GET_PrelimBillgDocItemPartner_PrelimBillingDocument_PrelimBillingDocumentItem_PartnerFunction",
+      "description": "Get entity from PrelimBillgDocItemPartner by key",
+      "openApiType": {
+        "path": "/PrelimBillgDocItemPartner/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/{PartnerFunction}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Preliminary Billing Document Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "PartnerFunction",
+            "description": "Partner Function",
+            "in": "path",
+            "newParameterName": "partnerfunction"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillgDocItemPartner_PrelimBillingDocument_PrelimBillingDocumentItem_PartnerFunction_Item",
+      "title": "GET_PrelimBillgDocItemPartner_PrelimBillingDocument_PrelimBillingDocumentItem_PartnerFunction_Item",
+      "description": "Get related _Item",
+      "openApiType": {
+        "path": "/PrelimBillgDocItemPartner/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/{PartnerFunction}/_Item",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Preliminary Billing Document Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "PartnerFunction",
+            "description": "Partner Function",
+            "in": "path",
+            "newParameterName": "partnerfunction"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillgDocItemPartner_PrelimBillingDocument_PrelimBillingDocumentItem_PartnerFunction_PrelimBillingDocument",
+      "title": "GET_PrelimBillgDocItemPartner_PrelimBillingDocument_PrelimBillingDocumentItem_PartnerFunction_PrelimBillingDocument",
+      "description": "Get related _PrelimBillingDocument",
+      "openApiType": {
+        "path": "/PrelimBillgDocItemPartner/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/{PartnerFunction}/_PrelimBillingDocument",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Preliminary Billing Document Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "PartnerFunction",
+            "description": "Partner Function",
+            "in": "path",
+            "newParameterName": "partnerfunction"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillgDocumentItemText",
+      "title": "GET_PrelimBillgDocumentItemText",
+      "description": "Get entities from PrelimBillgDocumentItemText",
+      "openApiType": {
+        "path": "/PrelimBillgDocumentItemText",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillgDocumentItemText_PrelimBillingDocument_PrelimBillingDocumentItem_Language_LongTextID",
+      "title": "GET_PrelimBillgDocumentItemText_PrelimBillingDocument_PrelimBillingDocumentItem_Language_LongTextID",
+      "description": "Get entity from PrelimBillgDocumentItemText by key",
+      "openApiType": {
+        "path": "/PrelimBillgDocumentItemText/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/{Language}/{LongTextID}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Billing Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "Language",
+            "description": "Language Key",
+            "in": "path",
+            "newParameterName": "language"
+          },
+          {
+            "name": "LongTextID",
+            "description": "Text ID",
+            "in": "path",
+            "newParameterName": "longtextid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "DELETE_PrelimBillgDocumentItemText_PrelimBillingDocument_PrelimBillingDocumentItem_Language_LongTextID",
+      "title": "DELETE_PrelimBillgDocumentItemText_PrelimBillingDocument_PrelimBillingDocumentItem_Language_LongTextID",
+      "description": "Delete entity from PrelimBillgDocumentItemText",
+      "openApiType": {
+        "path": "/PrelimBillgDocumentItemText/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/{Language}/{LongTextID}",
+        "method": "delete",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Billing Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "Language",
+            "description": "Language Key",
+            "in": "path",
+            "newParameterName": "language"
+          },
+          {
+            "name": "LongTextID",
+            "description": "Text ID",
+            "in": "path",
+            "newParameterName": "longtextid"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "PATCH_PrelimBillgDocumentItemText_PrelimBillingDocument_PrelimBillingDocumentItem_Language_LongTextID",
+      "title": "PATCH_PrelimBillgDocumentItemText_PrelimBillingDocument_PrelimBillingDocumentItem_Language_LongTextID",
+      "description": "Update entity in PrelimBillgDocumentItemText",
+      "openApiType": {
+        "path": "/PrelimBillgDocumentItemText/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/{Language}/{LongTextID}",
+        "method": "patch",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New property values"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Billing Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "Language",
+            "description": "Language Key",
+            "in": "path",
+            "newParameterName": "language"
+          },
+          {
+            "name": "LongTextID",
+            "description": "Text ID",
+            "in": "path",
+            "newParameterName": "longtextid"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PrelimBillgDocumentItemText_PrelimBillingDocument_PrelimBillingDocumentItem_Language_LongTextID_Item",
+      "title": "GET_PrelimBillgDocumentItemText_PrelimBillingDocument_PrelimBillingDocumentItem_Language_LongTextID_Item",
+      "description": "Get related _Item",
+      "openApiType": {
+        "path": "/PrelimBillgDocumentItemText/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/{Language}/{LongTextID}/_Item",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Billing Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "Language",
+            "description": "Language Key",
+            "in": "path",
+            "newParameterName": "language"
+          },
+          {
+            "name": "LongTextID",
+            "description": "Text ID",
+            "in": "path",
+            "newParameterName": "longtextid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillgDocumentItemText_PrelimBillingDocument_PrelimBillingDocumentItem_Language_LongTextID_PrelimBillingDocument",
+      "title": "GET_PrelimBillgDocumentItemText_PrelimBillingDocument_PrelimBillingDocumentItem_Language_LongTextID_PrelimBillingDocument",
+      "description": "Get related _PrelimBillingDocument",
+      "openApiType": {
+        "path": "/PrelimBillgDocumentItemText/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/{Language}/{LongTextID}/_PrelimBillingDocument",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Billing Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "Language",
+            "description": "Language Key",
+            "in": "path",
+            "newParameterName": "language"
+          },
+          {
+            "name": "LongTextID",
+            "description": "Text ID",
+            "in": "path",
+            "newParameterName": "longtextid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillingDocumentItem",
+      "title": "GET_PrelimBillingDocumentItem",
+      "description": "Get entities from PrelimBillingDocumentItem",
+      "openApiType": {
+        "path": "/PrelimBillingDocumentItem",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem",
+      "title": "GET_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem",
+      "description": "Get entity from PrelimBillingDocumentItem by key",
+      "openApiType": {
+        "path": "/PrelimBillingDocumentItem/{PrelimBillingDocument}/{PrelimBillingDocumentItem}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Preliminary Billing Document Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "PATCH_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem",
+      "title": "PATCH_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem",
+      "description": "Update entity in PrelimBillingDocumentItem",
+      "openApiType": {
+        "path": "/PrelimBillingDocumentItem/{PrelimBillingDocument}/{PrelimBillingDocumentItem}",
+        "method": "patch",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New property values"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Preliminary Billing Document Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem_ItemPartner",
+      "title": "GET_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem_ItemPartner",
+      "description": "Get entities from related _ItemPartner",
+      "openApiType": {
+        "path": "/PrelimBillingDocumentItem/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/_ItemPartner",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Preliminary Billing Document Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem_ItemText",
+      "title": "GET_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem_ItemText",
+      "description": "Get entities from related _ItemText",
+      "openApiType": {
+        "path": "/PrelimBillingDocumentItem/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/_ItemText",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Preliminary Billing Document Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem_ItemText",
+      "title": "POST_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem_ItemText",
+      "description": "Add new entity to related _ItemText",
+      "openApiType": {
+        "path": "/PrelimBillingDocumentItem/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/_ItemText",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New entity"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Preliminary Billing Document Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem_PrelimBillingDocument",
+      "title": "GET_PrelimBillingDocumentItem_PrelimBillingDocument_PrelimBillingDocumentItem_PrelimBillingDocument",
+      "description": "Get related _PrelimBillingDocument",
+      "openApiType": {
+        "path": "/PrelimBillingDocumentItem/{PrelimBillingDocument}/{PrelimBillingDocumentItem}/_PrelimBillingDocument",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PrelimBillingDocumentItem",
+            "description": "Preliminary Billing Document Item",
+            "in": "path",
+            "newParameterName": "prelimbillingdocumentitem"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillingDocumentPartner",
+      "title": "GET_PrelimBillingDocumentPartner",
+      "description": "Get entities from PrelimBillingDocumentPartner",
+      "openApiType": {
+        "path": "/PrelimBillingDocumentPartner",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillingDocumentPartner_PrelimBillingDocument_PartnerFunction",
+      "title": "GET_PrelimBillingDocumentPartner_PrelimBillingDocument_PartnerFunction",
+      "description": "Get entity from PrelimBillingDocumentPartner by key",
+      "openApiType": {
+        "path": "/PrelimBillingDocumentPartner/{PrelimBillingDocument}/{PartnerFunction}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PartnerFunction",
+            "description": "Partner Function",
+            "in": "path",
+            "newParameterName": "partnerfunction"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PrelimBillingDocumentPartner_PrelimBillingDocument_PartnerFunction_PrelimBillingDocument",
+      "title": "GET_PrelimBillingDocumentPartner_PrelimBillingDocument_PartnerFunction_PrelimBillingDocument",
+      "description": "Get related _PrelimBillingDocument",
+      "openApiType": {
+        "path": "/PrelimBillingDocumentPartner/{PrelimBillingDocument}/{PartnerFunction}/_PrelimBillingDocument",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PartnerFunction",
+            "description": "Partner Function",
+            "in": "path",
+            "newParameterName": "partnerfunction"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument",
+      "title": "GET_PreliminaryBillingDocument",
+      "description": "Get entities from PreliminaryBillingDocument",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_SAPselfCreateFromSDDocument",
+      "title": "POST_PreliminaryBillingDocument_SAPselfCreateFromSDDocument",
+      "description": "Invoke action CreateFromSDDocument",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/SAP__self.CreateFromSDDocument",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Action parameters"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument",
+      "description": "Get entity from PreliminaryBillingDocument by key",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "PATCH_PreliminaryBillingDocument_PrelimBillingDocument",
+      "title": "PATCH_PreliminaryBillingDocument_PrelimBillingDocument",
+      "description": "Update entity in PreliminaryBillingDocument",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}",
+        "method": "patch",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New property values"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfWithdrawFromApproval",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfWithdrawFromApproval",
+      "description": "Invoke action WithdrawFromApproval",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/SAP__self.WithdrawFromApproval",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfReject",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfReject",
+      "description": "Invoke action Reject",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/SAP__self.Reject",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfSetStatusToFinalized",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfSetStatusToFinalized",
+      "description": "Invoke action SetStatusToFinalized",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/SAP__self.SetStatusToFinalized",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfSetStatusToInProgress",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfSetStatusToInProgress",
+      "description": "Invoke action SetStatusToInProgress",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/SAP__self.SetStatusToInProgress",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfCreateManualItem",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_SAPselfCreateManualItem",
+      "description": "Invoke action CreateManualItem",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/SAP__self.CreateManualItem",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Action parameters"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_Item",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_Item",
+      "description": "Get entities from related _Item",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_Item",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_Partner",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_Partner",
+      "description": "Get entities from related _Partner",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_Partner",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument",
+      "description": "Get related _PricingDocument",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_SAPselfUpdatePrices",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_SAPselfUpdatePrices",
+      "description": "Invoke action UpdatePrices",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/SAP__self.UpdatePrices",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Action parameters"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement",
+      "description": "Get entities from related _PricingDocumentElement",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentElement",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$search",
+            "description": "Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)",
+            "in": "query",
+            "newParameterName": "search"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement",
+      "description": "Add new entity to related _PricingDocumentElement",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentElement",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New entity"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingProcedureStep2_PricingDocumentElementCounter2",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingProcedureStep2_PricingDocumentElementCounter2",
+      "description": "Get entity from related _PricingDocumentElement by key",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentElement/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingProcedureStep-2}/{PricingDocumentElementCounter-2}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingProcedureStep-2",
+            "description": "Step Number",
+            "in": "path",
+            "newParameterName": "pricingprocedurestep_2"
+          },
+          {
+            "name": "PricingDocumentElementCounter-2",
+            "description": "Condition Counter",
+            "in": "path",
+            "newParameterName": "pricingdocumentelementcounter_2"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "DELETE_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingProcedureStep2_PricingDocumentElementCounter2",
+      "title": "DELETE_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingProcedureStep2_PricingDocumentElementCounter2",
+      "description": "Delete entity from related _PricingDocumentElement",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentElement/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingProcedureStep-2}/{PricingDocumentElementCounter-2}",
+        "method": "delete",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingProcedureStep-2",
+            "description": "Step Number",
+            "in": "path",
+            "newParameterName": "pricingprocedurestep_2"
+          },
+          {
+            "name": "PricingDocumentElementCounter-2",
+            "description": "Condition Counter",
+            "in": "path",
+            "newParameterName": "pricingdocumentelementcounter_2"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "PATCH_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingProcedureStep2_PricingDocumentElementCounter2",
+      "title": "PATCH_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingProcedureStep2_PricingDocumentElementCounter2",
+      "description": "Update entity in related _PricingDocumentElement",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentElement/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingProcedureStep-2}/{PricingDocumentElementCounter-2}",
+        "method": "patch",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New property values"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingProcedureStep-2",
+            "description": "Step Number",
+            "in": "path",
+            "newParameterName": "pricingprocedurestep_2"
+          },
+          {
+            "name": "PricingDocumentElementCounter-2",
+            "description": "Condition Counter",
+            "in": "path",
+            "newParameterName": "pricingdocumentelementcounter_2"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingProcedureStep2_PricingDocumentElementCounter2_PricingDocument",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentElement_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingProcedureStep2_PricingDocumentElementCounter2_PricingDocument",
+      "description": "Get related _PricingDocument",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentElement/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingProcedureStep-2}/{PricingDocumentElementCounter-2}/_PricingDocument",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingProcedureStep-2",
+            "description": "Step Number",
+            "in": "path",
+            "newParameterName": "pricingprocedurestep_2"
+          },
+          {
+            "name": "PricingDocumentElementCounter-2",
+            "description": "Condition Counter",
+            "in": "path",
+            "newParameterName": "pricingdocumentelementcounter_2"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem",
+      "description": "Get entities from related _PricingDocumentItem",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$search",
+            "description": "Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)",
+            "in": "query",
+            "newParameterName": "search"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem",
+      "description": "Add new entity to related _PricingDocumentItem",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New entity"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2",
+      "description": "Get entity from related _PricingDocumentItem by key",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "DELETE_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2",
+      "title": "DELETE_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2",
+      "description": "Delete entity from related _PricingDocumentItem",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}",
+        "method": "delete",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "PATCH_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2",
+      "title": "PATCH_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2",
+      "description": "Update entity in related _PricingDocumentItem",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}",
+        "method": "patch",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New property values"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_SAPselfUpdatePrices",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_SAPselfUpdatePrices",
+      "description": "Invoke action UpdatePrices",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}/SAP__self.UpdatePrices",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Action parameters"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocument",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocument",
+      "description": "Get related _PricingDocument",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}/_PricingDocument",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement",
+      "description": "Get entities from related _PricingDocumentItemElement",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}/_PricingDocumentItemElement",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$search",
+            "description": "Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)",
+            "in": "query",
+            "newParameterName": "search"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement",
+      "description": "Add new entity to related _PricingDocumentItemElement",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}/_PricingDocumentItemElement",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New entity"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement_PricingDocument3_PrcgDocumentHostObjectNodeID3_PrcgDocHostObjSONTInUppercase3_PricingDocumentItem3_PricingProcedureStep3_PricingDocItemElementCounter3",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement_PricingDocument3_PrcgDocumentHostObjectNodeID3_PrcgDocHostObjSONTInUppercase3_PricingDocumentItem3_PricingProcedureStep3_PricingDocItemElementCounter3",
+      "description": "Get entity from related _PricingDocumentItemElement by key",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}/_PricingDocumentItemElement/{PricingDocument-3}/{PrcgDocumentHostObjectNodeID-3}/{PrcgDocHostObjSONTInUppercase-3}/{PricingDocumentItem-3}/{PricingProcedureStep-3}/{PricingDocItemElementCounter-3}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          },
+          {
+            "name": "PricingDocument-3",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_3"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-3",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_3"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-3",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_3"
+          },
+          {
+            "name": "PricingDocumentItem-3",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_3"
+          },
+          {
+            "name": "PricingProcedureStep-3",
+            "description": "Step Number",
+            "in": "path",
+            "newParameterName": "pricingprocedurestep_3"
+          },
+          {
+            "name": "PricingDocItemElementCounter-3",
+            "description": "Condition Counter",
+            "in": "path",
+            "newParameterName": "pricingdocitemelementcounter_3"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "DELETE_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement_PricingDocument3_PrcgDocumentHostObjectNodeID3_PrcgDocHostObjSONTInUppercase3_PricingDocumentItem3_PricingProcedureStep3_PricingDocItemElementCounter3",
+      "title": "DELETE_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement_PricingDocument3_PrcgDocumentHostObjectNodeID3_PrcgDocHostObjSONTInUppercase3_PricingDocumentItem3_PricingProcedureStep3_PricingDocItemElementCounter3",
+      "description": "Delete entity from related _PricingDocumentItemElement",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}/_PricingDocumentItemElement/{PricingDocument-3}/{PrcgDocumentHostObjectNodeID-3}/{PrcgDocHostObjSONTInUppercase-3}/{PricingDocumentItem-3}/{PricingProcedureStep-3}/{PricingDocItemElementCounter-3}",
+        "method": "delete",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          },
+          {
+            "name": "PricingDocument-3",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_3"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-3",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_3"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-3",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_3"
+          },
+          {
+            "name": "PricingDocumentItem-3",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_3"
+          },
+          {
+            "name": "PricingProcedureStep-3",
+            "description": "Step Number",
+            "in": "path",
+            "newParameterName": "pricingprocedurestep_3"
+          },
+          {
+            "name": "PricingDocItemElementCounter-3",
+            "description": "Condition Counter",
+            "in": "path",
+            "newParameterName": "pricingdocitemelementcounter_3"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "PATCH_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement_PricingDocument3_PrcgDocumentHostObjectNodeID3_PrcgDocHostObjSONTInUppercase3_PricingDocumentItem3_PricingProcedureStep3_PricingDocItemElementCounter3",
+      "title": "PATCH_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement_PricingDocument3_PrcgDocumentHostObjectNodeID3_PrcgDocHostObjSONTInUppercase3_PricingDocumentItem3_PricingProcedureStep3_PricingDocItemElementCounter3",
+      "description": "Update entity in related _PricingDocumentItemElement",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}/_PricingDocumentItemElement/{PricingDocument-3}/{PrcgDocumentHostObjectNodeID-3}/{PrcgDocHostObjSONTInUppercase-3}/{PricingDocumentItem-3}/{PricingProcedureStep-3}/{PricingDocItemElementCounter-3}",
+        "method": "patch",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New property values"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          },
+          {
+            "name": "PricingDocument-3",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_3"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-3",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_3"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-3",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_3"
+          },
+          {
+            "name": "PricingDocumentItem-3",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_3"
+          },
+          {
+            "name": "PricingProcedureStep-3",
+            "description": "Step Number",
+            "in": "path",
+            "newParameterName": "pricingprocedurestep_3"
+          },
+          {
+            "name": "PricingDocItemElementCounter-3",
+            "description": "Condition Counter",
+            "in": "path",
+            "newParameterName": "pricingdocitemelementcounter_3"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement_PricingDocument3_PrcgDocumentHostObjectNodeID3_PrcgDocHostObjSONTInUppercase3_PricingDocumentItem3_PricingProcedureStep3_PricingDocItemElementCounter3_PricingDocument",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement_PricingDocument3_PrcgDocumentHostObjectNodeID3_PrcgDocHostObjSONTInUppercase3_PricingDocumentItem3_PricingProcedureStep3_PricingDocItemElementCounter3_PricingDocument",
+      "description": "Get related _PricingDocument",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}/_PricingDocumentItemElement/{PricingDocument-3}/{PrcgDocumentHostObjectNodeID-3}/{PrcgDocHostObjSONTInUppercase-3}/{PricingDocumentItem-3}/{PricingProcedureStep-3}/{PricingDocItemElementCounter-3}/_PricingDocument",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          },
+          {
+            "name": "PricingDocument-3",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_3"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-3",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_3"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-3",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_3"
+          },
+          {
+            "name": "PricingDocumentItem-3",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_3"
+          },
+          {
+            "name": "PricingProcedureStep-3",
+            "description": "Step Number",
+            "in": "path",
+            "newParameterName": "pricingprocedurestep_3"
+          },
+          {
+            "name": "PricingDocItemElementCounter-3",
+            "description": "Condition Counter",
+            "in": "path",
+            "newParameterName": "pricingdocitemelementcounter_3"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement_PricingDocument3_PrcgDocumentHostObjectNodeID3_PrcgDocHostObjSONTInUppercase3_PricingDocumentItem3_PricingProcedureStep3_PricingDocItemElementCounter3_PricingDocumentItem",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_PricingDocument_PricingDocumentItem_PricingDocument2_PrcgDocumentHostObjectNodeID2_PrcgDocHostObjSONTInUppercase2_PricingDocumentItem2_PricingDocumentItemElement_PricingDocument3_PrcgDocumentHostObjectNodeID3_PrcgDocHostObjSONTInUppercase3_PricingDocumentItem3_PricingProcedureStep3_PricingDocItemElementCounter3_PricingDocumentItem",
+      "description": "Get related _PricingDocumentItem",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_PricingDocument/_PricingDocumentItem/{PricingDocument-2}/{PrcgDocumentHostObjectNodeID-2}/{PrcgDocHostObjSONTInUppercase-2}/{PricingDocumentItem-2}/_PricingDocumentItemElement/{PricingDocument-3}/{PrcgDocumentHostObjectNodeID-3}/{PrcgDocHostObjSONTInUppercase-3}/{PricingDocumentItem-3}/{PricingProcedureStep-3}/{PricingDocItemElementCounter-3}/_PricingDocumentItem",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "PricingDocument-2",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_2"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-2",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_2"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-2",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_2"
+          },
+          {
+            "name": "PricingDocumentItem-2",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_2"
+          },
+          {
+            "name": "PricingDocument-3",
+            "description": "Number of the Document Condition",
+            "in": "path",
+            "newParameterName": "pricingdocument_3"
+          },
+          {
+            "name": "PrcgDocumentHostObjectNodeID-3",
+            "description": "Business Document Number",
+            "in": "path",
+            "newParameterName": "prcgdocumenthostobjectnodeid_3"
+          },
+          {
+            "name": "PrcgDocHostObjSONTInUppercase-3",
+            "description": "SAP Object Node Type (SONT) in Uppercase Letters",
+            "in": "path",
+            "newParameterName": "prcgdochostobjsontinuppercase_3"
+          },
+          {
+            "name": "PricingDocumentItem-3",
+            "description": "Condition item number",
+            "in": "path",
+            "newParameterName": "pricingdocumentitem_3"
+          },
+          {
+            "name": "PricingProcedureStep-3",
+            "description": "Step Number",
+            "in": "path",
+            "newParameterName": "pricingprocedurestep_3"
+          },
+          {
+            "name": "PricingDocItemElementCounter-3",
+            "description": "Condition Counter",
+            "in": "path",
+            "newParameterName": "pricingdocitemelementcounter_3"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocument_PrelimBillingDocument_Text",
+      "title": "GET_PreliminaryBillingDocument_PrelimBillingDocument_Text",
+      "description": "Get entities from related _Text",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_Text",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_PreliminaryBillingDocument_PrelimBillingDocument_Text",
+      "title": "POST_PreliminaryBillingDocument_PrelimBillingDocument_Text",
+      "description": "Add new entity to related _Text",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocument/{PrelimBillingDocument}/_Text",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New entity"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Preliminary Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocumentText",
+      "title": "GET_PreliminaryBillingDocumentText",
+      "description": "Get entities from PreliminaryBillingDocumentText",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocumentText",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocumentText_PrelimBillingDocument_Language_LongTextID",
+      "title": "GET_PreliminaryBillingDocumentText_PrelimBillingDocument_Language_LongTextID",
+      "description": "Get entity from PreliminaryBillingDocumentText by key",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocumentText/{PrelimBillingDocument}/{Language}/{LongTextID}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "Language",
+            "description": "Language Key",
+            "in": "path",
+            "newParameterName": "language"
+          },
+          {
+            "name": "LongTextID",
+            "description": "Text ID",
+            "in": "path",
+            "newParameterName": "longtextid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "DELETE_PreliminaryBillingDocumentText_PrelimBillingDocument_Language_LongTextID",
+      "title": "DELETE_PreliminaryBillingDocumentText_PrelimBillingDocument_Language_LongTextID",
+      "description": "Delete entity from PreliminaryBillingDocumentText",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocumentText/{PrelimBillingDocument}/{Language}/{LongTextID}",
+        "method": "delete",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "Language",
+            "description": "Language Key",
+            "in": "path",
+            "newParameterName": "language"
+          },
+          {
+            "name": "LongTextID",
+            "description": "Text ID",
+            "in": "path",
+            "newParameterName": "longtextid"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "PATCH_PreliminaryBillingDocumentText_PrelimBillingDocument_Language_LongTextID",
+      "title": "PATCH_PreliminaryBillingDocumentText_PrelimBillingDocument_Language_LongTextID",
+      "description": "Update entity in PreliminaryBillingDocumentText",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocumentText/{PrelimBillingDocument}/{Language}/{LongTextID}",
+        "method": "patch",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New property values"
+          },
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "Language",
+            "description": "Language Key",
+            "in": "path",
+            "newParameterName": "language"
+          },
+          {
+            "name": "LongTextID",
+            "description": "Text ID",
+            "in": "path",
+            "newParameterName": "longtextid"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_PreliminaryBillingDocumentText_PrelimBillingDocument_Language_LongTextID_PrelimBillingDocument",
+      "title": "GET_PreliminaryBillingDocumentText_PrelimBillingDocument_Language_LongTextID_PrelimBillingDocument",
+      "description": "Get related _PrelimBillingDocument",
+      "openApiType": {
+        "path": "/PreliminaryBillingDocumentText/{PrelimBillingDocument}/{Language}/{LongTextID}/_PrelimBillingDocument",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "PrelimBillingDocument",
+            "description": "Billing Document",
+            "in": "path",
+            "newParameterName": "prelimbillingdocument"
+          },
+          {
+            "name": "Language",
+            "description": "Language Key",
+            "in": "path",
+            "newParameterName": "language"
+          },
+          {
+            "name": "LongTextID",
+            "description": "Text ID",
+            "in": "path",
+            "newParameterName": "longtextid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST__batch",
+      "title": "POST__batch",
+      "description": "Group multiple requests into a single request payload, see [Batch Requests](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_BatchRequests).\n\n*Please note that \"Try it out\" is not supported for this request.*",
+      "openApiType": {
+        "path": "/$batch",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Batch request"
+          }
+        ],
+        "requestBody": {
+          "contentType": "multipart/mixed;boundary=request-separator"
+        }
+      }
+    }
+  ]
+}

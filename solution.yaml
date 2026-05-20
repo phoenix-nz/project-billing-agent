@@ -1,0 +1,12 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: project-billing-agent-6efe9
+  version: 1.0.0
+  description: AI Agent that checks for due project billing elements and creates project billing requests and preliminary invoices in the approval phase
+
+assets:
+  - ref: ./assets/project-billing-agent/asset.yaml
+  - ref: ./assets/project-billing-request-mcp-server/asset.yaml
+  - ref: ./assets/preliminary-billing-document-mcp-server/asset.yaml

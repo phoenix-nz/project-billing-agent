@@ -1,0 +1,168 @@
+{
+  "summary": {
+    "total": 25,
+    "passed": 25,
+    "failed": 0,
+    "score": 100.0
+  },
+  "sections": [
+    {
+      "name": "Structure Tests",
+      "marker": "structure",
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100.0,
+      "tests": [
+        {
+          "name": "test_agent_directory_exists",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_app_directory_exists",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_requirements_txt_exists",
+          "outcome": "passed",
+          "duration": 0.0002
+        }
+      ]
+    },
+    {
+      "name": "Server Tests",
+      "marker": "server",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "score": 0.0,
+      "tests": []
+    },
+    {
+      "name": "Agent Tests",
+      "marker": "agent_tests",
+      "total": 22,
+      "passed": 22,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100.0,
+      "tests": [
+        {
+          "name": "test_invoke_returns_completed_status",
+          "outcome": "passed",
+          "duration": 3.4024
+        },
+        {
+          "name": "test_stream_yields_processing_then_result",
+          "outcome": "passed",
+          "duration": 0.0008
+        },
+        {
+          "name": "test_agent_uses_mcp_tools",
+          "outcome": "passed",
+          "duration": 0.013
+        },
+        {
+          "name": "test_returns_dict_with_expected_keys",
+          "outcome": "passed",
+          "duration": 0.0167
+        },
+        {
+          "name": "test_uses_provided_date",
+          "outcome": "passed",
+          "duration": 0.0008
+        },
+        {
+          "name": "test_defaults_to_today_when_no_date",
+          "outcome": "passed",
+          "duration": 0.0007
+        },
+        {
+          "name": "test_elements_is_list",
+          "outcome": "passed",
+          "duration": 0.0007
+        },
+        {
+          "name": "test_returns_dict_with_expected_keys",
+          "outcome": "passed",
+          "duration": 0.0009
+        },
+        {
+          "name": "test_carries_element_uuid",
+          "outcome": "passed",
+          "duration": 0.0008
+        },
+        {
+          "name": "test_returns_dict_with_expected_keys",
+          "outcome": "passed",
+          "duration": 0.0009
+        },
+        {
+          "name": "test_carries_request_uuid",
+          "outcome": "passed",
+          "duration": 0.0007
+        },
+        {
+          "name": "test_returns_dict_with_expected_keys",
+          "outcome": "passed",
+          "duration": 0.0008
+        },
+        {
+          "name": "test_carries_billing_document_request_id",
+          "outcome": "passed",
+          "duration": 0.0007
+        },
+        {
+          "name": "test_returns_dict_with_expected_keys",
+          "outcome": "passed",
+          "duration": 0.0008
+        },
+        {
+          "name": "test_carries_prelim_billing_document",
+          "outcome": "passed",
+          "duration": 0.0007
+        },
+        {
+          "name": "test_get_mcp_tools_returns_mock_tools_in_test_mode",
+          "outcome": "passed",
+          "duration": 0.0058
+        },
+        {
+          "name": "test_build_mock_tools_returns_empty_on_missing_file",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_build_mock_tools_returns_empty_on_invalid_json",
+          "outcome": "passed",
+          "duration": 0.0025
+        },
+        {
+          "name": "test_run_agent_propagates_exception",
+          "outcome": "passed",
+          "duration": 0.0019
+        },
+        {
+          "name": "test_stream_propagates_exception",
+          "outcome": "passed",
+          "duration": 0.0032
+        },
+        {
+          "name": "test_invoke_propagates_exception",
+          "outcome": "passed",
+          "duration": 0.0023
+        },
+        {
+          "name": "test_graph_ends_without_tool_calls",
+          "outcome": "passed",
+          "duration": 0.0138
+        }
+      ],
+      "coverage": 92.35
+    }
+  ]
+}

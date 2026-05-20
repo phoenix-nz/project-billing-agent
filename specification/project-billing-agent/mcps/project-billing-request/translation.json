@@ -1,0 +1,897 @@
+{
+  "mcpTranslationVersion": "0.1",
+  "target": {
+    "ordId": "sap.s4:apiResource:CE_PROJECTBILLINGREQUEST_0001:v1",
+    "type": "openapi-v3"
+  },
+  "serverInfo": {
+    "name": "sap.mcp/project_billing_request",
+    "title": "project_billing_request",
+    "version": "1.0.0",
+    "description": "MCP server for the project_billing_request service."
+  },
+  "tools": [
+    {
+      "name": "GET_ProjectBillingRequest",
+      "title": "GET_ProjectBillingRequest",
+      "description": "Get entities from ProjectBillingRequest",
+      "openApiType": {
+        "path": "/ProjectBillingRequest",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_ProjectBillingRequest_SAPselfCreateBDRForPrepayment",
+      "title": "POST_ProjectBillingRequest_SAPselfCreateBDRForPrepayment",
+      "description": "Invoke action CreateBDRForPrepayment",
+      "openApiType": {
+        "path": "/ProjectBillingRequest/SAP__self.CreateBDRForPrepayment",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Action parameters"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "POST_ProjectBillingRequest_SAPselfCreateProjectBillingRequest",
+      "title": "POST_ProjectBillingRequest_SAPselfCreateProjectBillingRequest",
+      "description": "Invoke action CreateProjectBillingRequest",
+      "openApiType": {
+        "path": "/ProjectBillingRequest/SAP__self.CreateProjectBillingRequest",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Action parameters"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_ProjectBillingRequest_ProjectBillingRequestUUID",
+      "title": "GET_ProjectBillingRequest_ProjectBillingRequestUUID",
+      "description": "Get entity from ProjectBillingRequest by key",
+      "openApiType": {
+        "path": "/ProjectBillingRequest/{ProjectBillingRequestUUID}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestUUID",
+            "description": "Project Billing Request UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestuuid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_ProjectBillingRequest_ProjectBillingRequestUUID_SAPselfCreateBillingDocumentRequest",
+      "title": "POST_ProjectBillingRequest_ProjectBillingRequestUUID_SAPselfCreateBillingDocumentRequest",
+      "description": "Invoke action CreateBillingDocumentRequest",
+      "openApiType": {
+        "path": "/ProjectBillingRequest/{ProjectBillingRequestUUID}/SAP__self.CreateBillingDocumentRequest",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Action parameters"
+          },
+          {
+            "name": "ProjectBillingRequestUUID",
+            "description": "Project Billing Request UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestuuid"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "POST_ProjectBillingRequest_ProjectBillingRequestUUID_SAPselfReincludeWrittenOffRevenue",
+      "title": "POST_ProjectBillingRequest_ProjectBillingRequestUUID_SAPselfReincludeWrittenOffRevenue",
+      "description": "Invoke action ReincludeWrittenOffRevenue",
+      "openApiType": {
+        "path": "/ProjectBillingRequest/{ProjectBillingRequestUUID}/SAP__self.ReincludeWrittenOffRevenue",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Action parameters"
+          },
+          {
+            "name": "ProjectBillingRequestUUID",
+            "description": "Project Billing Request UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestuuid"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "POST_ProjectBillingRequest_ProjectBillingRequestUUID_SAPselfDeleteProjectBillingRequest",
+      "title": "POST_ProjectBillingRequest_ProjectBillingRequestUUID_SAPselfDeleteProjectBillingRequest",
+      "description": "Invoke action DeleteProjectBillingRequest",
+      "openApiType": {
+        "path": "/ProjectBillingRequest/{ProjectBillingRequestUUID}/SAP__self.DeleteProjectBillingRequest",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestUUID",
+            "description": "Project Billing Request UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestuuid"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_ProjectBillingRequest_ProjectBillingRequestUUID_ProjectBillingReqItemTP",
+      "title": "GET_ProjectBillingRequest_ProjectBillingRequestUUID_ProjectBillingReqItemTP",
+      "description": "Get entities from related _ProjectBillingReqItemTP",
+      "openApiType": {
+        "path": "/ProjectBillingRequest/{ProjectBillingRequestUUID}/_ProjectBillingReqItemTP",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestUUID",
+            "description": "Project Billing Request UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestuuid"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_ProjectBillingRequest_ProjectBillingRequestUUID_ProjectBillingReqItemTP",
+      "title": "POST_ProjectBillingRequest_ProjectBillingRequestUUID_ProjectBillingReqItemTP",
+      "description": "Add new entity to related _ProjectBillingReqItemTP",
+      "openApiType": {
+        "path": "/ProjectBillingRequest/{ProjectBillingRequestUUID}/_ProjectBillingReqItemTP",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New entity"
+          },
+          {
+            "name": "ProjectBillingRequestUUID",
+            "description": "Project Billing Request UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestuuid"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_ProjectBillingRequest_ProjectBillingRequestUUID_WrittenOffPrjBillgElmEntry",
+      "title": "GET_ProjectBillingRequest_ProjectBillingRequestUUID_WrittenOffPrjBillgElmEntry",
+      "description": "Get entities from related _WrittenOffPrjBillgElmEntry",
+      "openApiType": {
+        "path": "/ProjectBillingRequest/{ProjectBillingRequestUUID}/_WrittenOffPrjBillgElmEntry",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestUUID",
+            "description": "Project Billing Request UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestuuid"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_ProjectBillingRequestItem",
+      "title": "GET_ProjectBillingRequestItem",
+      "description": "Get entities from ProjectBillingRequestItem",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItem",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_ProjectBillingRequestItem_SAPselfPostponeByDate",
+      "title": "POST_ProjectBillingRequestItem_SAPselfPostponeByDate",
+      "description": "Invoke action PostponeByDate",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItem/SAP__self.PostponeByDate",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Action parameters"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "GET_ProjectBillingRequestItem_ProjectBillingRequestItemUUID",
+      "title": "GET_ProjectBillingRequestItem_ProjectBillingRequestItemUUID",
+      "description": "Get entity from ProjectBillingRequestItem by key",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "description": "Project Billing Request Item UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestitemuuid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "DELETE_ProjectBillingRequestItem_ProjectBillingRequestItemUUID",
+      "title": "DELETE_ProjectBillingRequestItem_ProjectBillingRequestItemUUID",
+      "description": "Delete entity from ProjectBillingRequestItem",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}",
+        "method": "delete",
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "description": "Project Billing Request Item UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestitemuuid"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "PATCH_ProjectBillingRequestItem_ProjectBillingRequestItemUUID",
+      "title": "PATCH_ProjectBillingRequestItem_ProjectBillingRequestItemUUID",
+      "description": "Update entity in ProjectBillingRequestItem",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}",
+        "method": "patch",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "New property values"
+          },
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "description": "Project Billing Request Item UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestitemuuid"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "POST_ProjectBillingRequestItem_ProjectBillingRequestItemUUID_SAPselfResetBillableValue",
+      "title": "POST_ProjectBillingRequestItem_ProjectBillingRequestItemUUID_SAPselfResetBillableValue",
+      "description": "Invoke action ResetBillableValue",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}/SAP__self.ResetBillableValue",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Action parameters"
+          },
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "description": "Project Billing Request Item UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestitemuuid"
+          }
+        ],
+        "requestBody": {
+          "contentType": "application/json"
+        }
+      }
+    },
+    {
+      "name": "POST_ProjectBillingRequestItem_ProjectBillingRequestItemUUID_SAPselfPostponeProjBillgReqItem",
+      "title": "POST_ProjectBillingRequestItem_ProjectBillingRequestItemUUID_SAPselfPostponeProjBillgReqItem",
+      "description": "Invoke action PostponeProjBillgReqItem",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}/SAP__self.PostponeProjBillgReqItem",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "description": "Project Billing Request Item UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestitemuuid"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST_ProjectBillingRequestItem_ProjectBillingRequestItemUUID_SAPselfWriteOffProjBillgReqItem",
+      "title": "POST_ProjectBillingRequestItem_ProjectBillingRequestItemUUID_SAPselfWriteOffProjBillgReqItem",
+      "description": "Invoke action WriteOffProjBillgReqItem",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}/SAP__self.WriteOffProjBillgReqItem",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "description": "Project Billing Request Item UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestitemuuid"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_ProjectBillingRequestItem_ProjectBillingRequestItemUUID_PrjBlgReqItemJrnlEntrLink",
+      "title": "GET_ProjectBillingRequestItem_ProjectBillingRequestItemUUID_PrjBlgReqItemJrnlEntrLink",
+      "description": "Get related _PrjBlgReqItemJrnlEntrLink",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}/_PrjBlgReqItemJrnlEntrLink",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "description": "Project Billing Request Item UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestitemuuid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_ProjectBillingRequestItem_ProjectBillingRequestItemUUID_ProjectBillingRequestTP",
+      "title": "GET_ProjectBillingRequestItem_ProjectBillingRequestItemUUID_ProjectBillingRequestTP",
+      "description": "Get related _ProjectBillingRequestTP",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItem/{ProjectBillingRequestItemUUID}/_ProjectBillingRequestTP",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "ProjectBillingRequestItemUUID",
+            "description": "Project Billing Request Item UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestitemuuid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_ProjectBillingRequestItemJELnk",
+      "title": "GET_ProjectBillingRequestItemJELnk",
+      "description": "Get entities from ProjectBillingRequestItemJELnk",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItemJELnk",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_ProjectBillingRequestItemJELnk_ProjBillgElmntEntrItmUUID",
+      "title": "GET_ProjectBillingRequestItemJELnk_ProjBillgElmntEntrItmUUID",
+      "description": "Get entity from ProjectBillingRequestItemJELnk by key",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItemJELnk/{ProjBillgElmntEntrItmUUID}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "ProjBillgElmntEntrItmUUID",
+            "description": "Project Billing Element Entry UUID",
+            "in": "path",
+            "newParameterName": "projbillgelmntentritmuuid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_ProjectBillingRequestItemJELnk_ProjBillgElmntEntrItmUUID_ProjectBillingRequestItem",
+      "title": "GET_ProjectBillingRequestItemJELnk_ProjBillgElmntEntrItmUUID_ProjectBillingRequestItem",
+      "description": "Get entities from related _ProjectBillingRequestItem",
+      "openApiType": {
+        "path": "/ProjectBillingRequestItemJELnk/{ProjBillgElmntEntrItmUUID}/_ProjectBillingRequestItem",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "ProjBillgElmntEntrItmUUID",
+            "description": "Project Billing Element Entry UUID",
+            "in": "path",
+            "newParameterName": "projbillgelmntentritmuuid"
+          },
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_WrittenOffProjectBillgElmEntry",
+      "title": "GET_WrittenOffProjectBillgElmEntry",
+      "description": "Get entities from WrittenOffProjectBillgElmEntry",
+      "openApiType": {
+        "path": "/WrittenOffProjectBillgElmEntry",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "$top",
+            "description": "Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)",
+            "in": "query",
+            "newParameterName": "top"
+          },
+          {
+            "name": "$skip",
+            "description": "Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)",
+            "in": "query",
+            "newParameterName": "skip"
+          },
+          {
+            "name": "$filter",
+            "description": "Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)",
+            "in": "query",
+            "newParameterName": "filter"
+          },
+          {
+            "name": "$count",
+            "description": "Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)",
+            "in": "query",
+            "newParameterName": "count"
+          },
+          {
+            "name": "$orderby",
+            "description": "Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)",
+            "in": "query",
+            "newParameterName": "orderby"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_WrittenOffProjectBillgElmEntry_ProjBillgElmntEntrItmUUID_ProjectBillingRequestUUID",
+      "title": "GET_WrittenOffProjectBillgElmEntry_ProjBillgElmntEntrItmUUID_ProjectBillingRequestUUID",
+      "description": "Get entity from WrittenOffProjectBillgElmEntry by key",
+      "openApiType": {
+        "path": "/WrittenOffProjectBillgElmEntry/{ProjBillgElmntEntrItmUUID}/{ProjectBillingRequestUUID}",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "ProjBillgElmntEntrItmUUID",
+            "description": "Project Billing Element Entry UUID",
+            "in": "path",
+            "newParameterName": "projbillgelmntentritmuuid"
+          },
+          {
+            "name": "ProjectBillingRequestUUID",
+            "description": "Project Billing Request UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestuuid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "GET_WrittenOffProjectBillgElmEntry_ProjBillgElmntEntrItmUUID_ProjectBillingRequestUUID_ProjectBillingRequest",
+      "title": "GET_WrittenOffProjectBillgElmEntry_ProjBillgElmntEntrItmUUID_ProjectBillingRequestUUID_ProjectBillingRequest",
+      "description": "Get related _ProjectBillingRequest",
+      "openApiType": {
+        "path": "/WrittenOffProjectBillgElmEntry/{ProjBillgElmntEntrItmUUID}/{ProjectBillingRequestUUID}/_ProjectBillingRequest",
+        "method": "get",
+        "parameters": [
+          {
+            "name": "ProjBillgElmntEntrItmUUID",
+            "description": "Project Billing Element Entry UUID",
+            "in": "path",
+            "newParameterName": "projbillgelmntentritmuuid"
+          },
+          {
+            "name": "ProjectBillingRequestUUID",
+            "description": "Project Billing Request UUID",
+            "in": "path",
+            "newParameterName": "projectbillingrequestuuid"
+          },
+          {
+            "name": "$select",
+            "description": "Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)",
+            "in": "query",
+            "newParameterName": "select"
+          },
+          {
+            "name": "$expand",
+            "description": "Expand related entities, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)",
+            "in": "query",
+            "newParameterName": "expand"
+          }
+        ],
+        "requestBody": {}
+      }
+    },
+    {
+      "name": "POST__batch",
+      "title": "POST__batch",
+      "description": "Group multiple requests into a single request payload, see [Batch Requests](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_BatchRequests).\n\n*Please note that \"Try it out\" is not supported for this request.*",
+      "openApiType": {
+        "path": "/$batch",
+        "method": "post",
+        "parameters": [
+          {
+            "name": "body",
+            "description": "Batch request"
+          }
+        ],
+        "requestBody": {
+          "contentType": "multipart/mixed;boundary=request-separator"
+        }
+      }
+    }
+  ]
+}

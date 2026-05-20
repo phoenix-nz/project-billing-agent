@@ -1,0 +1,10 @@
+apiVersion: asset.sap/v1
+kind: Asset
+
+type: mcp-server
+
+metadata:
+  name: preliminary-billing-document-mcp-server
+  ordId: customer.mcpbuilder.s4:apiResource:preliminary_billing_document_MCP:v1
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
